@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "siminchina": {
+      "command": "npx",
+      "args": ["-y", "siminchina-mcp@1.0.0"]
+    }
+  }
+}

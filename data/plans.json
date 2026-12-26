@@ -1,0 +1,960 @@
+[
+  {
+    "id": "tripcom-hk-exit",
+    "slug": "trip-com-hk-exit",
+    "brand": "Trip.com",
+    "planName": "Mainland China 5G eSIM (Hong Kong Exit Standard)",
+    "category": "esim",
+    "tiers": [
+      {
+        "days": 7,
+        "dataGb": 14,
+        "priceUsd": 8.9,
+        "dailyCostUsd": 1.27
+      },
+      {
+        "days": 15,
+        "dataGb": 30,
+        "priceUsd": 16.5,
+        "dailyCostUsd": 1.1
+      },
+      {
+        "days": 30,
+        "dataGb": 60,
+        "priceUsd": 29.8,
+        "dailyCostUsd": 0.99
+      }
+    ],
+    "exitIpCountry": "HK",
+    "simMccCode": "454",
+    "accessMatrix": {
+      "google": true,
+      "whatsapp": true,
+      "instagram": true,
+      "tiktok": false,
+      "chatgpt": false,
+      "claude": false,
+      "zoom": true
+    },
+    "cnLocalAppLatency": "low",
+    "hotspotPolicy": {
+      "allowed": true,
+      "dailyLimitMb": null,
+      "fupThrottleSpec": "Daily high-speed bucket (2GB/day on standard tiers); throttles to 128-384kbps after daily high-speed cap until next midnight UTC+8"
+    },
+    "phoneNumber": {
+      "included": false,
+      "prefix": null,
+      "canReceiveCnSms": false,
+      "canMakeCnVoice": false
+    },
+    "requiresHkOfcaKyc": false,
+    "requiresCnPassportInPerson": false,
+    "canActivateOnMainlandWifi": "yes",
+    "mainlandWifiNote": "Trip.com checkout and China-optimized SM-DP+ profile servers work directly over Mainland hotel Wi-Fi without a VPN.",
+    "scenarioRole": "budget-hk",
+    "isAffiliate": true,
+    "affiliateNetwork": "travelpayouts",
+    "affiliateUrl": null,
+    "pros": [
+      "Among the lowest per-GB prices for Mainland China 5G roaming with direct QR code installation and no mandatory third-party app.",
+      "Short Hong Kong regional peering keeps Alipay, WeChat Pay, Amap, and DiDi responsive at airports and rail stations.",
+      "Exempt from Hong Kong OFCA real-name registration under Cap. 106AI because it is a mainland-only outbound roaming profile (requiresHkOfcaKyc: false)."
+    ],
+    "cons": [
+      "Pure Hong Kong exit IP routing (paired with HK carrier SIM MCC 454) triggers region blocks on TikTok, ChatGPT, and Claude.",
+      "Listing options on Trip.com vary by wholesale supplier; buyers must verify whether they selected the Hong Kong exit or Singapore smart-routing variant."
+    ],
+    "verifiedAt": "2026-12-25",
+    "sourceUrl": "https://www.trip.com/guide/phone/china-esim.html",
+    "evidenceTier": "traveler-reports",
+    "priceCheckedAt": "2026-12-25",
+    "contentUpdatedAt": "2026-12-25",
+    "communitySource": {
+      "forum": "Reddit r/chinatravel",
+      "reportedAt": "2026-11",
+      "url": "https://www.reddit.com/r/chinatravel/comments/1y1tjbd/",
+      "summary": "Travelers report fast Mainland app speeds via Hong Kong peering, while pure Hong Kong exit profiles (MCC 454) trigger TikTok and Claude/ChatGPT region blocks."
+    },
+    "testEvidence": null
+  },
+  {
+    "id": "tripcom-sg-smart",
+    "slug": "trip-com-sg-smart",
+    "brand": "Trip.com",
+    "planName": "Mainland China 5G eSIM (Singapore / Smart Routing)",
+    "category": "esim",
+    "tiers": [
+      {
+        "days": 7,
+        "dataGb": 21,
+        "priceUsd": 10.5,
+        "dailyCostUsd": 1.5
+      },
+      {
+        "days": 15,
+        "dataGb": 45,
+        "priceUsd": 19.5,
+        "dailyCostUsd": 1.3
+      },
+      {
+        "days": 30,
+        "dataGb": 90,
+        "priceUsd": 34.9,
+        "dailyCostUsd": 1.16
+      }
+    ],
+    "exitIpCountry": "SG+HK-Smart",
+    "simMccCode": "525",
+    "accessMatrix": {
+      "google": true,
+      "whatsapp": true,
+      "instagram": true,
+      "tiktok": true,
+      "chatgpt": true,
+      "claude": true,
+      "zoom": true
+    },
+    "cnLocalAppLatency": "low",
+    "hotspotPolicy": {
+      "allowed": true,
+      "dailyLimitMb": null,
+      "fupThrottleSpec": "Daily 3GB high-speed tiers or fixed total pools; throttles to 128-384kbps after daily allotment resets at UTC+8 midnight"
+    },
+    "phoneNumber": {
+      "included": false,
+      "prefix": null,
+      "canReceiveCnSms": false,
+      "canMakeCnVoice": false
+    },
+    "requiresHkOfcaKyc": false,
+    "requiresCnPassportInPerson": false,
+    "canActivateOnMainlandWifi": "yes",
+    "mainlandWifiNote": "Trip.com checkout and China-optimized SM-DP+ servers work directly on Mainland hotel Wi-Fi without a VPN—best rescue option if you already landed in China.",
+    "scenarioRole": "mainland-wifi-rescue",
+    "isAffiliate": true,
+    "affiliateNetwork": "travelpayouts",
+    "affiliateUrl": null,
+    "pros": [
+      "Smart overseas routing assigns Singapore gateway exits for ChatGPT, Claude, and iOS TikTok while keeping fast regional peering for everyday Chinese apps.",
+      "Can be purchased and activated over Mainland hotel Wi-Fi without a VPN via Trip.com checkout and China-accessible SM-DP+ delivery.",
+      "No real-name passport KYC required for this mainland-only outbound roaming profile, with unrestricted personal hotspot sharing on standard daily and total-data tiers."
+    ],
+    "cons": [
+      "On Android phones, the standalone TikTok app frequently fails hardcoded SIM/region checks on dynamic-routing profiles (use TikTok via mobile web browser on Android; iOS app generally loads normally).",
+      "Data-only roaming profile with no +86 phone number; hotel Wi-Fi still uses domestic Mainland routing and requires a separate tool."
+    ],
+    "verifiedAt": "2026-12-25",
+    "sourceUrl": "https://www.trip.com/guide/phone/china-esim.html",
+    "evidenceTier": "traveler-reports",
+    "priceCheckedAt": "2026-12-25",
+    "contentUpdatedAt": "2026-12-25",
+    "communitySource": {
+      "forum": "Reddit r/eSIMs",
+      "reportedAt": "2026-11",
+      "url": "https://www.reddit.com/r/eSIMs/comments/1xz2ccd/",
+      "summary": "Travelers confirm Trip.com smart-routed Mainland eSIMs dynamically assign Singapore exit IPs for ChatGPT and iOS TikTok with direct QR installation, while Android users often need the mobile web browser for TikTok."
+    },
+    "testEvidence": null
+  },
+  {
+    "id": "airalo-chinacom",
+    "slug": "airalo-chinacom",
+    "brand": "Airalo",
+    "planName": "Chinacom Local China eSIM",
+    "category": "esim",
+    "tiers": [
+      {
+        "days": 7,
+        "dataGb": 3,
+        "priceUsd": 10.5,
+        "dailyCostUsd": 1.5
+      },
+      {
+        "days": 30,
+        "dataGb": 10,
+        "priceUsd": 26.5,
+        "dailyCostUsd": 0.88
+      },
+      {
+        "days": 30,
+        "dataGb": 20,
+        "priceUsd": 40.0,
+        "dailyCostUsd": 1.33
+      },
+      {
+        "days": 10,
+        "dataGb": "unlimited",
+        "priceUsd": 35.0,
+        "dailyCostUsd": 3.5
+      }
+    ],
+    "exitIpCountry": "SG+HK-Smart",
+    "simMccCode": "525/454",
+    "accessMatrix": {
+      "google": true,
+      "whatsapp": true,
+      "instagram": true,
+      "tiktok": "partial",
+      "chatgpt": true,
+      "claude": true,
+      "zoom": true
+    },
+    "cnLocalAppLatency": "high",
+    "hotspotPolicy": {
+      "allowed": true,
+      "dailyLimitMb": null,
+      "fupThrottleSpec": "Fixed GB tiers run at full speed until exhausted; Unlimited tiers throttle to 1Mbps after 3GB/day FUP usage"
+    },
+    "phoneNumber": {
+      "included": false,
+      "prefix": null,
+      "canReceiveCnSms": false,
+      "canMakeCnVoice": false
+    },
+    "requiresHkOfcaKyc": false,
+    "requiresCnPassportInPerson": false,
+    "canActivateOnMainlandWifi": "no",
+    "mainlandWifiNote": "Must be purchased and installed on home or overseas Wi-Fi before departure; Airalo checkout and profile downloads are unreliable on Mainland hotel Wi-Fi.",
+    "scenarioRole": "sg-tiktok-ai",
+    "isAffiliate": true,
+    "affiliateNetwork": "impact",
+    "affiliateUrl": null,
+    "pros": [
+      "Polished iOS/Android app with in-app one-tap eSIM installation, top-ups, and clear data usage tracking.",
+      "Overseas-routed roaming gateway maintains access to Gmail, WhatsApp, Google Maps, and Zoom without a separate VPN app on cellular data."
+    ],
+    "cons": [
+      "Exit IP varies between Singapore and Hong Kong depending on wholesale batch, so TikTok and AI-app availability is not guaranteed on every activation.",
+      "Higher cost per gigabyte than Trip.com or 3HK DIY for trips over 5 days, and travelers report higher overseas round-trip latency and occasional Network Exception timeouts on DiDi, Alipay, and Amap."
+    ],
+    "verifiedAt": "2026-12-25",
+    "sourceUrl": "https://www.airalo.com/china-esim",
+    "evidenceTier": "traveler-reports",
+    "priceCheckedAt": "2026-12-25",
+    "contentUpdatedAt": "2026-12-25",
+    "communitySource": {
+      "forum": "Reddit r/chinatravel",
+      "reportedAt": "2026-10",
+      "url": "https://www.reddit.com/r/chinatravel/comments/1x30h33/",
+      "summary": "Travelers report reliable Google and WhatsApp loading on Chinacom alongside higher round-trip ping and occasional Network Exception errors in DiDi, Alipay, and Amap."
+    },
+    "testEvidence": null
+  },
+  {
+    "id": "holafly-china",
+    "slug": "holafly-china",
+    "brand": "Holafly",
+    "planName": "China Unlimited Data eSIM",
+    "category": "esim",
+    "tiers": [
+      {
+        "days": 5,
+        "dataGb": "unlimited",
+        "priceUsd": 20.9,
+        "dailyCostUsd": 4.18
+      },
+      {
+        "days": 10,
+        "dataGb": "unlimited",
+        "priceUsd": 36.9,
+        "dailyCostUsd": 3.69
+      },
+      {
+        "days": 15,
+        "dataGb": "unlimited",
+        "priceUsd": 50.9,
+        "dailyCostUsd": 3.39
+      },
+      {
+        "days": 30,
+        "dataGb": "unlimited",
+        "priceUsd": 74.9,
+        "dailyCostUsd": 2.5
+      }
+    ],
+    "exitIpCountry": "HK",
+    "simMccCode": "454",
+    "accessMatrix": {
+      "google": true,
+      "whatsapp": true,
+      "instagram": true,
+      "tiktok": false,
+      "chatgpt": false,
+      "claude": false,
+      "zoom": true
+    },
+    "cnLocalAppLatency": "medium",
+    "hotspotPolicy": {
+      "allowed": true,
+      "dailyLimitMb": null,
+      "fupThrottleSpec": "Unlimited phone data subject to carrier Fair Usage Policy (FUP) speed reductions after ~2-5GB/day heavy use; hotspot sharing is pooled at 1GB per purchased day across the full plan duration (e.g., 7GB total on a 7-day plan, no strict per-day cap)"
+    },
+    "phoneNumber": {
+      "included": false,
+      "prefix": null,
+      "canReceiveCnSms": false,
+      "canMakeCnVoice": false
+    },
+    "requiresHkOfcaKyc": false,
+    "requiresCnPassportInPerson": false,
+    "canActivateOnMainlandWifi": "no",
+    "mainlandWifiNote": "Must be purchased and installed before flying; Holafly checkout and eSIM provisioning servers are unreliable on Mainland hotel Wi-Fi without an existing overseas connection.",
+    "scenarioRole": "unlimited-heavy",
+    "isAffiliate": true,
+    "affiliateNetwork": "direct",
+    "affiliateUrl": null,
+    "pros": [
+      "Customizable exact-day validity from 1 to 90 days removes the need to estimate gigabyte allowances upfront.",
+      "Overseas-routed international roaming works automatically upon landing for WhatsApp, Google, and Instagram with 24/7 chat support."
+    ],
+    "cons": [
+      "Carrier Fair Usage Policy (FUP) can reduce speeds after heavy single-day phone use (~2-5GB), and hotspot sharing is pooled at 1GB per purchased day across the full plan duration (e.g., 7GB total on a 7-day plan; once exhausted, tethering stops for the remainder of the trip).",
+      "Wholesale exit routing shifts by batch (frequently Hong Kong, though some batches route via Singapore or Europe), so ChatGPT, Claude, and TikTok are commonly blocked and cannot be relied on; per-day cost is 2-3x higher than fixed-data Trip.com or 3HK tiers.",
+      "Refund requests for poor signal or throttling often require protracted support verification."
+    ],
+    "verifiedAt": "2026-12-25",
+    "sourceUrl": "https://esim.holafly.com/esim-china/",
+    "evidenceTier": "traveler-reports",
+    "priceCheckedAt": "2026-12-25",
+    "contentUpdatedAt": "2026-12-25",
+    "communitySource": {
+      "forum": "Reddit r/eSIMs",
+      "reportedAt": "2025-06",
+      "url": "https://www.reddit.com/r/eSIMs/comments/1l0ymx0/",
+      "summary": "r/eSIMs thread highlighting slow automated support responses and strict refund hurdles after activating a Holafly eSIM."
+    },
+    "testEvidence": null
+  },
+  {
+    "id": "nomad-china",
+    "slug": "nomad-china",
+    "brand": "Nomad",
+    "planName": "China Fixed & Day-Plan eSIM",
+    "category": "esim",
+    "tiers": [
+      {
+        "days": 7,
+        "dataGb": 1,
+        "priceUsd": 4.5,
+        "dailyCostUsd": 0.64
+      },
+      {
+        "days": 30,
+        "dataGb": 10,
+        "priceUsd": 18.0,
+        "dailyCostUsd": 0.6
+      },
+      {
+        "days": 30,
+        "dataGb": 20,
+        "priceUsd": 24.0,
+        "dailyCostUsd": 0.8
+      },
+      {
+        "days": 30,
+        "dataGb": 50,
+        "priceUsd": 37.0,
+        "dailyCostUsd": 1.23
+      }
+    ],
+    "exitIpCountry": "HK",
+    "simMccCode": "454",
+    "accessMatrix": {
+      "google": true,
+      "whatsapp": true,
+      "instagram": true,
+      "tiktok": false,
+      "chatgpt": false,
+      "claude": false,
+      "zoom": true
+    },
+    "cnLocalAppLatency": "medium",
+    "hotspotPolicy": {
+      "allowed": true,
+      "dailyLimitMb": null,
+      "fupThrottleSpec": "Fixed data plans run full speed until pool depletion; Unlimited Day-Plans throttle to 1Mbps after 2GB/day high-speed threshold"
+    },
+    "phoneNumber": {
+      "included": false,
+      "prefix": null,
+      "canReceiveCnSms": false,
+      "canMakeCnVoice": false
+    },
+    "requiresHkOfcaKyc": false,
+    "requiresCnPassportInPerson": false,
+    "canActivateOnMainlandWifi": "no",
+    "mainlandWifiNote": "Must be purchased and installed before departure; Nomad app login and eSIM activation servers cannot be relied upon over Mainland hotel Wi-Fi.",
+    "scenarioRole": "budget-hk",
+    "isAffiliate": true,
+    "affiliateNetwork": "impact",
+    "affiliateUrl": null,
+    "pros": [
+      "Competitive 30-day fixed-data pricing (10GB-50GB, with 20GB around $24) with transparent gigabyte accounting and no hotspot cap on fixed bundles.",
+      "Clean mobile app makes it straightforward to add regional APAC bundles if continuing to Japan, Korea, or Southeast Asia."
+    ],
+    "cons": [
+      "Standard China wholesale profiles exit via Hong Kong (MCC 454), blocking ChatGPT, Claude, and TikTok.",
+      "Once day-plan FUP thresholds trigger (2GB/day -> 1Mbps), heavy map loading or uploads slow down noticeably, and refunds are refused after activation."
+    ],
+    "verifiedAt": "2026-12-25",
+    "sourceUrl": "https://www.nomadesim.com/china-eSIM",
+    "evidenceTier": "traveler-reports",
+    "priceCheckedAt": "2026-12-25",
+    "contentUpdatedAt": "2026-12-25",
+    "communitySource": {
+      "forum": "Reddit r/travelchina",
+      "reportedAt": "2026-07",
+      "url": "https://www.reddit.com/r/travelchina/comments/1uu2wcf/",
+      "summary": "r/travelchina discussion noting intermittent 2026 China eSIM slowdowns and stalls across multiple travel eSIM resellers."
+    },
+    "testEvidence": null
+  },
+  {
+    "id": "saily-china",
+    "slug": "saily-china",
+    "brand": "Saily",
+    "planName": "China Prepaid Travel eSIM",
+    "category": "esim",
+    "tiers": [
+      {
+        "days": 7,
+        "dataGb": 1,
+        "priceUsd": 4.49,
+        "dailyCostUsd": 0.64
+      },
+      {
+        "days": 30,
+        "dataGb": 5,
+        "priceUsd": 15.99,
+        "dailyCostUsd": 0.53
+      },
+      {
+        "days": 30,
+        "dataGb": 10,
+        "priceUsd": 26.99,
+        "dailyCostUsd": 0.9
+      },
+      {
+        "days": 30,
+        "dataGb": 20,
+        "priceUsd": 39.99,
+        "dailyCostUsd": 1.33
+      }
+    ],
+    "exitIpCountry": "SG+HK-Smart",
+    "simMccCode": "454 / Virtual",
+    "accessMatrix": {
+      "google": true,
+      "whatsapp": true,
+      "instagram": true,
+      "tiktok": "partial",
+      "chatgpt": true,
+      "claude": true,
+      "zoom": true
+    },
+    "cnLocalAppLatency": "medium",
+    "hotspotPolicy": {
+      "allowed": true,
+      "dailyLimitMb": null,
+      "fupThrottleSpec": "Fixed high-speed data pool with no daily FUP cap; default exit frequently lands in Hong Kong unless you enable the in-app Virtual Location switch to a non-HK node"
+    },
+    "phoneNumber": {
+      "included": false,
+      "prefix": null,
+      "canReceiveCnSms": false,
+      "canMakeCnVoice": false
+    },
+    "requiresHkOfcaKyc": false,
+    "requiresCnPassportInPerson": false,
+    "canActivateOnMainlandWifi": "no",
+    "mainlandWifiNote": "Must be purchased and installed before departure; Saily (Nord Security) servers and checkout are blocked or unreliable on Mainland hotel Wi-Fi.",
+    "scenarioRole": "sg-tiktok-ai",
+    "isAffiliate": true,
+    "affiliateNetwork": "impact",
+    "affiliateUrl": null,
+    "pros": [
+      "Built-in Virtual Location toggle from the Nord Security team lets you route ChatGPT and Claude outside Hong Kong on cellular data without installing a separate VPN app.",
+      "Single reusable eSIM profile across trips with optional ad-blocker and web-protection filters."
+    ],
+    "cons": [
+      "Default routing often exits through Hong Kong (MCC 454), so you must manually toggle Virtual Location for AI apps, and TikTok access remains inconsistent across devices.",
+      "Higher retail pricing ($15.99/5GB, $26.99/10GB, $39.99/20GB) than Trip.com or 3HK DIY, with traveler reports of slow initial registration at Chengdu, Chongqing, and Guangzhou airports."
+    ],
+    "verifiedAt": "2026-12-25",
+    "sourceUrl": "https://saily.com/esim-china/",
+    "evidenceTier": "traveler-reports",
+    "priceCheckedAt": "2026-12-25",
+    "contentUpdatedAt": "2026-12-25",
+    "communitySource": {
+      "forum": "Reddit r/saily",
+      "reportedAt": "2026-05",
+      "url": "https://www.reddit.com/r/saily/comments/1t1k9zh/",
+      "summary": "Traveler reports landing connectivity drops and support delays on Saily in China, switching to Trip.com for ride-hailing."
+    },
+    "testEvidence": null
+  },
+  {
+    "id": "jetpac-china",
+    "slug": "jetpac-china",
+    "brand": "Jetpac",
+    "planName": "China 5G Multi-Network eSIM",
+    "category": "esim",
+    "tiers": [
+      {
+        "days": 7,
+        "dataGb": 3,
+        "priceUsd": 7.0,
+        "dailyCostUsd": 1.0
+      },
+      {
+        "days": 30,
+        "dataGb": 10,
+        "priceUsd": 17.0,
+        "dailyCostUsd": 0.57
+      },
+      {
+        "days": 30,
+        "dataGb": 20,
+        "priceUsd": 28.0,
+        "dailyCostUsd": 0.93
+      },
+      {
+        "days": 30,
+        "dataGb": 40,
+        "priceUsd": 45.0,
+        "priceLocal": "promo ~$34.99",
+        "dailyCostUsd": 1.5
+      }
+    ],
+    "exitIpCountry": "SG",
+    "simMccCode": "525",
+    "accessMatrix": {
+      "google": true,
+      "whatsapp": true,
+      "instagram": true,
+      "tiktok": true,
+      "chatgpt": true,
+      "claude": true,
+      "zoom": true
+    },
+    "cnLocalAppLatency": "medium",
+    "hotspotPolicy": {
+      "allowed": true,
+      "dailyLimitMb": null,
+      "fupThrottleSpec": "Fixed high-speed data tiers with unrestricted hotspot sharing; low-bandwidth essential access for WhatsApp and Google Maps continues briefly after data exhaustion"
+    },
+    "phoneNumber": {
+      "included": false,
+      "prefix": null,
+      "canReceiveCnSms": false,
+      "canMakeCnVoice": false
+    },
+    "requiresHkOfcaKyc": false,
+    "requiresCnPassportInPerson": false,
+    "canActivateOnMainlandWifi": "no",
+    "mainlandWifiNote": "Must be purchased and installed before departure; complete Jetpac checkout and eSIM download on overseas Wi-Fi prior to landing in China.",
+    "scenarioRole": "sg-tiktok-ai",
+    "isAffiliate": true,
+    "affiliateNetwork": "impact",
+    "affiliateUrl": null,
+    "pros": [
+      "Singapore-issued roaming gateway (MCC 525) passes region checks for TikTok, ChatGPT, and Claude on cellular data without extra VPN switching.",
+      "Unrestricted hotspot tethering, multi-network carrier fallback inside China, and competitive 10GB-40GB fixed pricing (40GB/30d regularly promoted around $34.99 vs. $45 list price)."
+    ],
+    "cons": [
+      "Latency to Mainland China apps is modestly higher than Hong Kong-peered eSIMs due to the longer Singapore return path.",
+      "Data-only roaming profile without a +86 phone number; complimentary flight-delay lounge perks require registering your flight before departure."
+    ],
+    "verifiedAt": "2026-12-25",
+    "sourceUrl": "https://www.jetpacglobal.com/esim-china/",
+    "evidenceTier": "traveler-reports",
+    "priceCheckedAt": "2026-12-25",
+    "contentUpdatedAt": "2026-12-25",
+    "communitySource": {
+      "forum": "Reddit r/eSIMs",
+      "reportedAt": "2025-05",
+      "url": "https://www.reddit.com/r/eSIMs/comments/1kv9nrt/",
+      "summary": "Travelers recommend Jetpac's Singapore exit IP (MCC 525) for reliable ChatGPT, Claude, and TikTok access along with unrestricted tethering."
+    },
+    "testEvidence": null
+  },
+  {
+    "id": "3hk-diy-control",
+    "slug": "3hk-diy-prepaid",
+    "brand": "3 Hong Kong (3HK)",
+    "planName": "DIY Prepaid Greater China eSIM (Unaffiliated Benchmark)",
+    "category": "esim",
+    "tiers": [
+      {
+        "days": 30,
+        "dataGb": 15,
+        "priceUsd": 17.7,
+        "priceLocal": "HK$138",
+        "dailyCostUsd": 0.59
+      },
+      {
+        "days": 30,
+        "dataGb": 30,
+        "priceUsd": 25.4,
+        "priceLocal": "HK$198",
+        "dailyCostUsd": 0.85
+      },
+      {
+        "days": 365,
+        "dataGb": 20,
+        "priceUsd": 34.4,
+        "priceLocal": "HK$268 (20GB base; up to 35GB w/ social promo)",
+        "dailyCostUsd": 0.09
+      }
+    ],
+    "exitIpCountry": "HK",
+    "simMccCode": "454",
+    "accessMatrix": {
+      "google": true,
+      "whatsapp": true,
+      "instagram": true,
+      "tiktok": false,
+      "chatgpt": false,
+      "claude": false,
+      "zoom": true
+    },
+    "cnLocalAppLatency": "low",
+    "hotspotPolicy": {
+      "allowed": true,
+      "dailyLimitMb": null,
+      "fupThrottleSpec": "Fixed high-speed Greater China roaming pool (Mainland China + HK + Macau; 365-day HK$268 tier allocates ~20-35GB depending on active social-data promo) with NO 1GB/day daily speed throttle and unrestricted personal hotspot"
+    },
+    "phoneNumber": {
+      "included": true,
+      "prefix": "+852",
+      "canReceiveCnSms": false,
+      "canMakeCnVoice": false
+    },
+    "requiresHkOfcaKyc": true,
+    "requiresCnPassportInPerson": false,
+    "canActivateOnMainlandWifi": "partial",
+    "mainlandWifiNote": "three.com.hk is reachable inside Mainland China (zero-rated self-service portal) and supports camera auto-scanning of your passport for fast OFCA real-name approval, though pre-flight activation is still smoother.",
+    "scenarioRole": "control-benchmark",
+    "isAffiliate": false,
+    "affiliateNetwork": null,
+    "affiliateUrl": null,
+    "pros": [
+      "Direct carrier benchmark (no affiliate link) with a fixed high-speed data pool (no 1GB/day daily throttle) and the lowest $/GB rate for repeat or long-stay Greater China visits (HK$268 / ~$34.40 for 365 days across Mainland China, Hong Kong, and Macau).",
+      "Direct Hong Kong carrier peering delivers fast response times for both western apps (Google/WhatsApp) and Chinese apps (Alipay/DiDi/Amap)."
+    ],
+    "cons": [
+      "Unlike mainland-only roaming eSIMs (which are statutorily exempt under Hong Kong Cap. 106AI), 3HK DIY includes a +852 number and Hong Kong local service so mandatory OFCA real-name KYC applies (three.com.hk camera passport auto-scan approves in seconds); 3HK SoSIM closed new +86 sub-numbers and 3HK DIY +86 add-ons reject foreign passports.",
+      "Pure Hong Kong exit IP routing (paired with HK carrier SIM MCC 454) triggers region blocks on TikTok, ChatGPT, and Claude, and the included +852 Hong Kong number cannot satisfy strict Mainland +86 SMS forms."
+    ],
+    "verifiedAt": "2026-12-25",
+    "sourceUrl": "https://www.three.com.hk/prepaid/DIY/en/offer/travel",
+    "evidenceTier": "traveler-reports",
+    "priceCheckedAt": "2026-12-25",
+    "contentUpdatedAt": "2026-12-25",
+    "communitySource": {
+      "forum": "Reddit r/chinatravel",
+      "reportedAt": "2026-11",
+      "url": "https://www.reddit.com/r/chinatravel/comments/1y3uvp0/",
+      "summary": "Frequent visitors highlight 3HK DIY's HK$268 365-day Greater China value while flagging Hong Kong OFCA eKYC requirements and HK-IP blocks on TikTok and AI tools."
+    },
+    "testEvidence": null
+  },
+  {
+    "id": "airport-unicom-telecom-mobile-control",
+    "slug": "airport-china-carrier-sim",
+    "brand": "China Unicom / Telecom / Mobile",
+    "planName": "Airport Prepaid Tourist Physical SIM (7/15/30-Day Control)",
+    "category": "physical-sim",
+    "tiers": [
+      {
+        "days": 7,
+        "dataGb": 15,
+        "priceUsd": 12.8,
+        "priceLocal": "¥85 RMB",
+        "dailyCostUsd": 1.83
+      },
+      {
+        "days": 15,
+        "dataGb": 30,
+        "priceUsd": 20.3,
+        "priceLocal": "¥135 RMB",
+        "dailyCostUsd": 1.35
+      },
+      {
+        "days": 30,
+        "dataGb": 60,
+        "priceUsd": 29.3,
+        "priceLocal": "¥195 RMB",
+        "dailyCostUsd": 0.98
+      }
+    ],
+    "exitIpCountry": "CN",
+    "simMccCode": "460",
+    "accessMatrix": {
+      "google": false,
+      "whatsapp": false,
+      "instagram": false,
+      "tiktok": false,
+      "chatgpt": false,
+      "claude": false,
+      "zoom": false
+    },
+    "cnLocalAppLatency": "low",
+    "hotspotPolicy": {
+      "allowed": true,
+      "dailyLimitMb": null,
+      "fupThrottleSpec": "Domestic 5G/4G high-speed bucket (10-60GB + 80-300 local voice minutes); prepaid tourist tiers auto-expire with no recurring contract"
+    },
+    "phoneNumber": {
+      "included": true,
+      "prefix": "+86",
+      "canReceiveCnSms": true,
+      "canMakeCnVoice": true
+    },
+    "requiresHkOfcaKyc": false,
+    "requiresCnPassportInPerson": true,
+    "canActivateOnMainlandWifi": "no",
+    "mainlandWifiNote": "Physical SIM issued in person at Mainland airport carrier counters with passport and facial verification; cannot be downloaded over Wi-Fi.",
+    "scenarioRole": "control-benchmark",
+    "isAffiliate": false,
+    "affiliateNetwork": null,
+    "affiliateUrl": null,
+    "pros": [
+      "The most straightforward legal way for foreign visitors to obtain a genuine native +86 mobile number that passes every Mainland SMS code, Dianping queue, bike-share rental, and courier call.",
+      "Unaffiliated official carrier pricing (~¥80-¥200 RMB across 7/15/30-day tiers) with auto-expiring tourist packages and lowest possible latency on domestic apps."
+    ],
+    "cons": [
+      "Domestic Mainland China routing (MCC 460) cannot reach Google, WhatsApp, Instagram, TikTok, or ChatGPT without a separate overseas data eSIM or standalone tool.",
+      "Requires original passport and in-person facial verification at airport counters; standalone carrier desks at PEK/PKX mostly close 18:00-21:00 (24/7 international service desks run at PVG T1/T2 and CAN T2/T3), and physical SIMs cannot fit eSIM-only phones.",
+      "Google Pixel 6-10 models often miss local VoLTE voice/SMS on domestic SIMs (see the Phone Compatibility guide for Pixel 11+)."
+    ],
+    "verifiedAt": "2026-12-25",
+    "sourceUrl": "https://english.shanghai.gov.cn/",
+    "evidenceTier": "traveler-reports",
+    "priceCheckedAt": "2026-12-25",
+    "contentUpdatedAt": "2026-12-25",
+    "communitySource": {
+      "forum": "Reddit r/travelchina",
+      "reportedAt": "2025-05",
+      "url": "https://www.reddit.com/r/travelchina/comments/1kpr7il/",
+      "summary": "r/travelchina discussion confirming carrier-locked US phones cannot accept Mainland local SIMs or third-party eSIMs until the carrier lock is removed."
+    },
+    "testEvidence": null
+  },
+  {
+    "id": "nihao-mobile",
+    "slug": "nihao-mobile-china-sim",
+    "brand": "Nihao Mobile",
+    "planName": "English-Support China Unicom +86 Physical SIM",
+    "category": "physical-sim",
+    "tiers": [
+      {
+        "days": 15,
+        "dataGb": 30,
+        "priceUsd": 30.0,
+        "priceLocal": "¥200 RMB",
+        "dailyCostUsd": 2.0
+      },
+      {
+        "days": 30,
+        "dataGb": 60,
+        "priceUsd": 45.0,
+        "priceLocal": "¥300 RMB",
+        "dailyCostUsd": 1.5
+      }
+    ],
+    "exitIpCountry": "CN",
+    "simMccCode": "460",
+    "accessMatrix": {
+      "google": false,
+      "whatsapp": false,
+      "instagram": false,
+      "tiktok": false,
+      "chatgpt": false,
+      "claude": false,
+      "zoom": false
+    },
+    "cnLocalAppLatency": "low",
+    "hotspotPolicy": {
+      "allowed": true,
+      "dailyLimitMb": null,
+      "fupThrottleSpec": "China Unicom domestic 5G/4G Travel Plans (15d 30GB ¥200 / 30d 60GB ¥300; recurring monthly expat plans start from ¥88/mo); optional ¥29.9 RMB one-time China Travel Pass parks the +86 number permanently with zero monthly fee"
+    },
+    "phoneNumber": {
+      "included": true,
+      "prefix": "+86",
+      "canReceiveCnSms": true,
+      "canMakeCnVoice": true
+    },
+    "requiresHkOfcaKyc": false,
+    "requiresCnPassportInPerson": false,
+    "canActivateOnMainlandWifi": "no",
+    "mainlandWifiNote": "Physical China Unicom SIM delivered to your Chinese hotel or Shanghai airport pickup after online passport pre-verification; not an eSIM.",
+    "scenarioRole": "control-benchmark",
+    "isAffiliate": false,
+    "affiliateNetwork": null,
+    "affiliateUrl": null,
+    "pros": [
+      "Provides a real China Unicom +86 phone number with full English customer support, online passport pre-verification, and delivery directly to your Chinese hotel or Shanghai airport pickup.",
+      "Optional ¥29.9 RMB one-time China Travel Pass (no monthly fee) keeps your +86 number active across repeat visits and discounts future top-up packs."
+    ],
+    "cons": [
+      "Uses domestic Mainland routing (MCC 460), so international services (Google, WhatsApp, ChatGPT) do not load on this SIM alone; pair in dual-SIM mode with an overseas data eSIM.",
+      "Pricier than walk-up airport tourist cards (¥200 for 15d / ¥300 for 30d) and requires a physical SIM slot (unusable on eSIM-only iPhones or US Pixel 10/11)."
+    ],
+    "verifiedAt": "2026-12-25",
+    "sourceUrl": "https://www.nihaomobile.cn/en/home",
+    "evidenceTier": "official-terms",
+    "priceCheckedAt": "2026-12-25",
+    "contentUpdatedAt": "2026-12-25",
+    "communitySource": null,
+    "testEvidence": null
+  },
+  {
+    "id": "glocalme-pocket-wifi",
+    "slug": "glocalme-pocket-wifi",
+    "brand": "GlocalMe",
+    "planName": "CloudSIM Portable Hotspot + Greater China Data Pack",
+    "category": "pocket-wifi",
+    "tiers": [
+      {
+        "days": 7,
+        "dataGb": 5,
+        "priceUsd": 22.0,
+        "dailyCostUsd": 3.14
+      },
+      {
+        "days": 30,
+        "dataGb": 10,
+        "priceUsd": 39.2,
+        "dailyCostUsd": 1.31
+      },
+      {
+        "days": 30,
+        "dataGb": 30,
+        "priceUsd": 69.0,
+        "dailyCostUsd": 2.3
+      }
+    ],
+    "exitIpCountry": "SG+HK-Smart",
+    "simMccCode": "Variable",
+    "accessMatrix": {
+      "google": true,
+      "whatsapp": true,
+      "instagram": true,
+      "tiktok": "partial",
+      "chatgpt": true,
+      "claude": true,
+      "zoom": true
+    },
+    "cnLocalAppLatency": "medium",
+    "hotspotPolicy": {
+      "allowed": true,
+      "dailyLimitMb": null,
+      "fupThrottleSpec": "Dedicated CloudSIM Wi-Fi router connects up to 8-10 devices simultaneously; Greater China fixed data packs run full speed until pool exhaustion"
+    },
+    "phoneNumber": {
+      "included": false,
+      "prefix": null,
+      "canReceiveCnSms": false,
+      "canMakeCnVoice": false
+    },
+    "requiresHkOfcaKyc": false,
+    "requiresCnPassportInPerson": false,
+    "canActivateOnMainlandWifi": "no",
+    "mainlandWifiNote": "Dedicated CloudSIM portable Wi-Fi hardware; purchase and ship before departure rather than activating over Mainland Wi-Fi.",
+    "scenarioRole": "pocket-wifi",
+    "isAffiliate": true,
+    "affiliateNetwork": "awin",
+    "affiliateUrl": null,
+    "pros": [
+      "Practical workaround for carrier-locked phones (AT&T, Verizon, Rogers) and HK iPhone 11-16 / Mainland CH/A dual-SIM phones that lack travel eSIM hardware.",
+      "Reusable hardware shares overseas-routed connectivity across 8-10 family phones and laptops without triggering home carrier roaming bills."
+    ],
+    "cons": [
+      "Requires purchasing hardware upfront ($60-$150+ device cost on top of data packs) and carrying/charging an extra battery device all day.",
+      "CloudSIM exit nodes shift dynamically between Hong Kong and overseas gateways by batch (TikTok/AI-app access is not guaranteed on every session), includes no +86 number, and companions lose internet if separated from the router."
+    ],
+    "verifiedAt": "2026-12-25",
+    "sourceUrl": "https://store.glocalme.com/",
+    "evidenceTier": "official-terms",
+    "priceCheckedAt": "2026-12-25",
+    "contentUpdatedAt": "2026-12-25",
+    "communitySource": null,
+    "testEvidence": null
+  },
+  {
+    "id": "travelwifi-china",
+    "slug": "travelwifi-china-rental",
+    "brand": "TravelWifi",
+    "planName": "China Overseas-Routed Pocket Wi-Fi Rental",
+    "category": "pocket-wifi",
+    "tiers": [
+      {
+        "days": 5,
+        "dataGb": 5,
+        "priceUsd": 44.75,
+        "dailyCostUsd": 8.95
+      },
+      {
+        "days": 10,
+        "dataGb": 10,
+        "priceUsd": 84.5,
+        "dailyCostUsd": 8.45
+      },
+      {
+        "days": 15,
+        "dataGb": 15,
+        "priceUsd": 119.25,
+        "dailyCostUsd": 7.95
+      }
+    ],
+    "exitIpCountry": "SG+HK-Smart",
+    "simMccCode": "Variable",
+    "accessMatrix": {
+      "google": true,
+      "whatsapp": true,
+      "instagram": true,
+      "tiktok": "partial",
+      "chatgpt": true,
+      "claude": true,
+      "zoom": true
+    },
+    "cnLocalAppLatency": "medium",
+    "hotspotPolicy": {
+      "allowed": true,
+      "dailyLimitMb": null,
+      "fupThrottleSpec": "Daily 1GB high-speed rental tier (higher 3GB/5GB tiers available); throttles to 256-512kbps after daily cap; supports up to 5-10 Wi-Fi clients"
+    },
+    "phoneNumber": {
+      "included": false,
+      "prefix": null,
+      "canReceiveCnSms": false,
+      "canMakeCnVoice": false
+    },
+    "requiresHkOfcaKyc": false,
+    "requiresCnPassportInPerson": false,
+    "canActivateOnMainlandWifi": "no",
+    "mainlandWifiNote": "Rental portable Wi-Fi hardware shipped to your home address or picked up at international hubs prior to departure.",
+    "scenarioRole": "pocket-wifi",
+    "isAffiliate": true,
+    "affiliateNetwork": "direct",
+    "affiliateUrl": null,
+    "pros": [
+      "No upfront hardware purchase needed for one-off trips; ships to home address before departure or offers international hub pickup for carrier-locked phones.",
+      "Routes traffic through overseas gateways for international work tools (Gmail, Slack, Zoom, WhatsApp) across multiple family or team devices."
+    ],
+    "cons": [
+      "At ~$7.95-$8.95/day plus shipping/return logistics, it exceeds travel eSIM pricing for solo carrier-free phone travelers.",
+      "Overseas exit IP nodes vary by wholesale batch (Singapore, Europe, or Hong Kong), so confirm non-HK routing if TikTok or ChatGPT is critical; avoid domestic-only mainland airport rentals, and late returns incur steep daily fees."
+    ],
+    "verifiedAt": "2026-12-25",
+    "sourceUrl": "https://travelwifi.com/",
+    "evidenceTier": "official-terms",
+    "priceCheckedAt": "2026-12-25",
+    "contentUpdatedAt": "2026-12-25",
+    "communitySource": null,
+    "testEvidence": null
+  }
+]

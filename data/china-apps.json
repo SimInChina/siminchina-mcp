@@ -1,0 +1,507 @@
+[
+  {
+    "id": "alipay",
+    "name": "Alipay",
+    "chineseName": "支付宝",
+    "category": "payments",
+    "plus86NeedLevel": "not-needed",
+    "standaloneAppForeignNumber": "works",
+    "miniProgramBypass": {
+      "available": true,
+      "hostApp": "Alipay",
+      "summary": "Alipay itself is the primary super-app host for foreign travelers, embedding English-friendly DiDi, Taobao Instant Commerce (formerly Ele.me), transit QR codes, and translation."
+    },
+    "coreFrictionPoints": [
+      "Single transactions above ¥200 RMB paid with international Visa/Mastercard incur a 3% processing fee on the ENTIRE transaction amount (not just the portion above ¥200). Do NOT split a single purchase into back-to-back sub-¥200 swipes—rapid split transactions frequently trigger automated risk-control freezes.",
+      "After passport KYC, official foreign-card spending caps are $5,000 USD per single transaction and $50,000 USD annual cumulative limit; foreign bank 3DS SMS codes require toggling your home SIM on briefly (or using bank app push approvals).",
+      "Personal peer-to-peer QR codes and red packets generally reject foreign cards; only registered merchant QR codes work reliably."
+    ],
+    "stepByStepWorkaround": [
+      "Install Alipay and register with your home mobile number at least 72 hours before departure.",
+      "Complete passport identity verification under Account -> Identity Information (unlocking the $5,000 single / $50,000 annual foreign-card limit) and link two separate foreign cards (Visa/Mastercard) as backup.",
+      "Notify your card issuer of China travel dates and prefer bank app push/biometric 3DS over travel eSIM data; if you briefly re-enable your home SIM solely to receive an incoming bank 3DS SMS, keep Data Roaming OFF, decline all incoming calls, send zero outgoing texts, and verify your carrier's current roaming billing-trigger terms before departure.",
+      "Accept the 3% fee on single merchant bills over ¥200 RMB (or pay directly by physical foreign card/cash at hotels) rather than splitting one bill into multiple rapid sub-¥200 payments, which risks triggering anti-fraud locks."
+    ],
+    "recommendedAlternative": null,
+    "verifiedAt": "2026-12-25",
+    "sourceUrl": "https://www.alipay.com/"
+  },
+  {
+    "id": "wechat",
+    "name": "WeChat & WeChat Pay",
+    "chineseName": "微信",
+    "category": "payments",
+    "plus86NeedLevel": "not-needed",
+    "standaloneAppForeignNumber": "works",
+    "miniProgramBypass": {
+      "available": true,
+      "hostApp": "WeChat",
+      "summary": "WeChat hosts restaurant ordering menus, museum portals, and built-in screen translation, though some third-party mini-programs still ask for a +86 SMS code."
+    },
+    "coreFrictionPoints": [
+      "Newly registered foreign accounts frequently trigger automated risk-control freezes that require an established WeChat user to scan a verification code.",
+      "Single transactions over ¥200 RMB with foreign cards incur a 3% fee on the ENTIRE transaction amount (do NOT split one purchase into rapid sub-¥200 swipes—this triggers anti-fraud locks); verified foreign-card caps are $5,000 USD per single transaction and $50,000 USD annually, and personal peer-to-peer transfers are unsupported.",
+      "Changing the bound phone number inside China often triggers security lockouts."
+    ],
+    "stepByStepWorkaround": [
+      "Register WeChat with your home number 2-4 weeks before departure and warm up the account with normal messages before flying.",
+      "Verify your passport inside Services -> Wallet -> ID Info (enabling the $5,000 single / $50,000 annual limit) and link your foreign card while still on your home IP network.",
+      "Never switch your WeChat phone number to a temporary tourist SIM while in China, avoid splitting >¥200 bills into back-to-back small payments, and always keep Alipay installed as your backup wallet."
+    ],
+    "recommendedAlternative": "Alipay (more stable verification and fewer sudden new-account freezes)",
+    "verifiedAt": "2026-12-25",
+    "sourceUrl": "https://www.wechat.com/en/"
+  },
+  {
+    "id": "didi",
+    "name": "DiDi Ride-Hailing",
+    "chineseName": "滴滴出行",
+    "category": "maps-transit",
+    "plus86NeedLevel": "optional-workaround",
+    "standaloneAppForeignNumber": "works",
+    "miniProgramBypass": {
+      "available": true,
+      "hostApp": "Both",
+      "summary": "The built-in English DiDi Travel mini-program inside Alipay or WeChat—and the international English DiDi standalone app—accept foreign phone numbers and foreign cards directly."
+    },
+    "coreFrictionPoints": [
+      "The domestic mainland Chinese DiDi app still favors +86 numbers, whereas the international English DiDi app and Alipay/WeChat mini-programs support foreign cards.",
+      "Drivers routinely call passengers to confirm pickup landmarks; without a +86 number, drivers cannot dial through and may cancel."
+    ],
+    "stepByStepWorkaround": [
+      "Open Alipay (or WeChat) and search 'DiDi Travel', or install the international English DiDi standalone app and link a foreign Visa or Mastercard.",
+      "Pin exact hotel entrances or designated airport e-hailing zones rather than highway curbs.",
+      "Immediately send an in-app chat message (which auto-translates) stating you are a foreign visitor without a local phone number and asking the driver to message inside the app."
+    ],
+    "recommendedAlternative": "Amap Global Ride-Hailing or Hotel Concierge Taxi Booking",
+    "verifiedAt": "2026-11-24",
+    "sourceUrl": "https://www.didiglobal.com/"
+  },
+  {
+    "id": "amap-global",
+    "name": "Amap (AutoNavi Global English)",
+    "chineseName": "高德地图",
+    "category": "maps-transit",
+    "plus86NeedLevel": "optional-workaround",
+    "standaloneAppForeignNumber": "unstable",
+    "miniProgramBypass": {
+      "available": true,
+      "hostApp": "Alipay",
+      "summary": "Core routing, subway transfers, and walking directions work without logging in; Amap Global also supports email sign-in to bypass foreign SMS walls, and Alipay embeds lightweight Amap taxi lookups."
+    },
+    "coreFrictionPoints": [
+      "Foreign SMS login codes can still time out, though switching to email registration inside Amap Global bypasses the +86 SMS prompt.",
+      "Some secondary merchant sub-pages and user reviews remain in Chinese despite the native English UI rollout."
+    ],
+    "stepByStepWorkaround": [
+      "Download Amap Global from the App Store or Google Play and switch language to English inside Settings -> General -> Language.",
+      "Use Amap without signing in for accurate GCJ-02 street positioning, real-time metro exit numbers, and walking navigation—or sign in via email to sync favorite pins without a +86 SMS.",
+      "Store key hotel and restaurant Chinese names in your phone notes app as an offline backup for taxi drivers."
+    ],
+    "recommendedAlternative": "Apple Maps (for iPhone users, powered by AutoNavi map data inside China)",
+    "verifiedAt": "2026-11-24",
+    "sourceUrl": "https://www.amap.com/"
+  },
+  {
+    "id": "apple-maps",
+    "name": "Apple Maps (China AutoNavi Base)",
+    "chineseName": "苹果地图",
+    "category": "maps-transit",
+    "plus86NeedLevel": "not-needed",
+    "standaloneAppForeignNumber": "works",
+    "miniProgramBypass": {
+      "available": false,
+      "hostApp": null,
+      "summary": "Native iOS app requiring no mini-program and no Chinese phone number; automatically switches to AutoNavi (GCJ-02) base maps inside Mainland China."
+    },
+    "coreFrictionPoints": [
+      "Available exclusively on Apple devices (iPhone/iPad); Android users must use Amap Global instead.",
+      "Business hours and user photo reviews for small neighborhood restaurants are thinner than Dianping or Amap."
+    ],
+    "stepByStepWorkaround": [
+      "Ensure Location Services are enabled on iOS; once physically in Mainland China, Apple Maps automatically loads accurate AutoNavi street and transit data.",
+      "Search landmarks in English or paste Chinese addresses copied from Trip.com or your hotel booking.",
+      "Use Apple Maps for walking and subway routing, and pair with Amap Global when you need detailed indoor mall exits."
+    ],
+    "recommendedAlternative": "Amap Global (for Android users or richer POI listings)",
+    "verifiedAt": "2026-11-24",
+    "sourceUrl": "https://www.apple.com/maps/"
+  },
+  {
+    "id": "baidu-maps",
+    "name": "Baidu Maps",
+    "chineseName": "百度地图",
+    "category": "maps-transit",
+    "plus86NeedLevel": "optional-workaround",
+    "standaloneAppForeignNumber": "unstable",
+    "miniProgramBypass": {
+      "available": false,
+      "hostApp": null,
+      "summary": "Baidu Maps launched a native English interface in January 2025 and supports guest navigation without signing in, though Amap Global and Apple Maps remain more consistent for English visitors."
+    },
+    "coreFrictionPoints": [
+      "Although Baidu Maps added an in-app English toggle in January 2025, deeper merchant reviews, promotions, and local ride sub-pages frequently revert to Chinese.",
+      "Signing in to sync favorites or write reviews still triggers occasional +86 verification prompts or unreliable foreign SMS delivery.",
+      "Offers no major navigation advantage over Amap Global or Apple Maps for short-term English-speaking visitors."
+    ],
+    "stepByStepWorkaround": [
+      "Switch Baidu Maps to English under Settings -> Language and run core walking, driving, and metro navigation in guest mode without logging in.",
+      "For cleaner end-to-end English menus and email-based favorites sync, pair or replace it with Amap Global (iOS/Android) or Apple Maps (iOS)."
+    ],
+    "recommendedAlternative": "Apple Maps (iOS) or Amap Global English (iOS & Android)",
+    "verifiedAt": "2026-11-24",
+    "sourceUrl": "https://map.baidu.com/"
+  },
+  {
+    "id": "railway-12306",
+    "name": "Railway 12306",
+    "chineseName": "铁路12306",
+    "category": "tickets-travel",
+    "plus86NeedLevel": "optional-workaround",
+    "standaloneAppForeignNumber": "unstable",
+    "miniProgramBypass": {
+      "available": true,
+      "hostApp": "Web",
+      "summary": "The official 12306 English mobile app and website accept email registration and passport verification without +86; allow 3–5 business days for manual passport review before the 15-day ticket release window."
+    },
+    "coreFrictionPoints": [
+      "Manual passport review on 12306 typically takes 3–5 business days, and China Rail opens bookings 15 days ahead—late sign-ups risk missing popular departures.",
+      "International SMS gateways for 2FA often time out, and direct foreign credit cards occasionally fail 3DS checkout on peak booking days.",
+      "Scanning the armrest QR code to order food delivery to your high-speed train seat strictly requires a +86 number.",
+      "Power bank rule check: 12306 high-speed rail security only checks battery capacity (<=100Wh / ~27,000mAh) and does NOT inspect for the China 3C mark (unlike Chinese domestic flights, which enforce 3C marks starting June 28, 2025)."
+    ],
+    "stepByStepWorkaround": [
+      "Register on the Railway 12306 English app using email verification and upload a clear passport bio-page photo 1–2 weeks before your trip (manual review takes 3–5 business days; tickets open 15 days before departure).",
+      "Pay inside 12306 via linked Alipay/WeChat Pay rather than direct raw foreign card entry for higher approval rates.",
+      "If 12306 verification stalls or tickets sell out at the 15-day release window, book directly through Trip.com (small booking fee, zero +86 friction, and English customer support)."
+    ],
+    "recommendedAlternative": "Trip.com High-Speed Rail Booking",
+    "verifiedAt": "2026-12-25",
+    "sourceUrl": "https://www.12306.cn/en/index.html"
+  },
+  {
+    "id": "trip-com",
+    "name": "Trip.com",
+    "chineseName": "携程国际版",
+    "category": "tickets-travel",
+    "plus86NeedLevel": "not-needed",
+    "standaloneAppForeignNumber": "works",
+    "miniProgramBypass": {
+      "available": true,
+      "hostApp": "Web",
+      "summary": "Full standalone English app and web platform built for international visitors; requires zero +86 number and accepts global Visa/Mastercard/Apple Pay."
+    },
+    "coreFrictionPoints": [
+      "Charges a modest service fee on China high-speed rail tickets compared to direct 12306 booking.",
+      "Certain rare municipal museums or off-the-beaten-path rural guesthouses may not appear in international inventory."
+    ],
+    "stepByStepWorkaround": [
+      "Create a Trip.com account with your regular email and foreign mobile number before leaving home.",
+      "Use Trip.com for high-speed rail tickets (auto-linked to your passport at station gates), major attraction tickets, and foreign-guest-friendly hotels.",
+      "Use Trip.com's 24/7 English in-app support when a local hotel or ticket desk needs a Mandarin phone call."
+    ],
+    "recommendedAlternative": null,
+    "verifiedAt": "2026-11-24",
+    "sourceUrl": "https://www.trip.com/"
+  },
+  {
+    "id": "meituan",
+    "name": "Meituan Food Delivery & Local Deals",
+    "chineseName": "美团",
+    "category": "food-local",
+    "plus86NeedLevel": "strongly-recommended",
+    "standaloneAppForeignNumber": "unstable",
+    "miniProgramBypass": {
+      "available": true,
+      "hostApp": "Both",
+      "summary": "Meituan supports Alipay and WeChat mini-programs (reusing passport KYC and foreign cards) plus standalone foreign-number sign-up and foreign cards—the real friction is delivery riders calling an unreachable foreign phone."
+    },
+    "coreFrictionPoints": [
+      "Delivery riders routinely call upon arrival at hotel lobbies or delivery shelves; unreachable foreign numbers cause delayed drop-offs or canceled orders.",
+      "Standalone foreign-number accounts on overseas roaming IPs can still encounter periodic anti-fraud verification prompts."
+    ],
+    "stepByStepWorkaround": [
+      "Order via the Meituan mini-program inside Alipay or WeChat (or the standalone Meituan app with a foreign card) and turn on built-in screen translation.",
+      "Ask your hotel front desk for permission to list reception's local phone number, select 'Leave at hotel reception / delivery shelf', and write your room number plus English booking name in the order notes.",
+      "You can also compare restaurants on Taobao Instant Commerce (formerly Ele.me) inside Alipay; for heavy food-delivery trips lasting 14+ days, add a genuine +86 airport SIM."
+    ],
+    "recommendedAlternative": "Taobao Instant Commerce (formerly Ele.me) inside Alipay or Hotel Front Desk Assistance",
+    "verifiedAt": "2026-11-24",
+    "sourceUrl": "https://www.meituan.com/"
+  },
+  {
+    "id": "eleme",
+    "name": "Taobao Instant Commerce (formerly Ele.me)",
+    "chineseName": "淘宝闪购（原饿了么）",
+    "category": "food-local",
+    "plus86NeedLevel": "optional-workaround",
+    "standaloneAppForeignNumber": "unstable",
+    "miniProgramBypass": {
+      "available": true,
+      "hostApp": "Alipay",
+      "summary": "Alibaba retired the standalone Ele.me brand in December 2025 and merged it into Taobao Instant Commerce (淘宝闪购); ordering via Alipay or Taobao reuses verified foreign cards and built-in translation."
+    },
+    "coreFrictionPoints": [
+      "Older Ele.me links and travel guides are outdated after Alibaba retired the standalone brand into Taobao Instant Commerce in December 2025.",
+      "Couriers still expect a callable local phone number if hotel security restricts elevator access or requires lobby pickup confirmation."
+    ],
+    "stepByStepWorkaround": [
+      "Open Alipay (or Taobao), search 'Taobao Instant Commerce' or '淘宝闪购', and turn on Alipay's built-in translation icon to browse restaurants and convenience stores.",
+      "Enter your hotel's exact Chinese address and select 'Leave at hotel reception / delivery shelf' in delivery instructions.",
+      "Provide your hotel front desk phone number (with staff permission) so the courier can confirm lobby drop-off without dialing a foreign number."
+    ],
+    "recommendedAlternative": "Meituan Mini-Program inside Alipay/WeChat or hotel concierge delivery",
+    "verifiedAt": "2026-11-24",
+    "sourceUrl": "https://taobaoshangou.ele.me/"
+  },
+  {
+    "id": "dianping",
+    "name": "Dianping Reviews & Queuing",
+    "chineseName": "大众点评",
+    "category": "food-local",
+    "plus86NeedLevel": "strongly-recommended",
+    "standaloneAppForeignNumber": "blocked",
+    "miniProgramBypass": {
+      "available": true,
+      "hostApp": "WeChat",
+      "summary": "The WeChat Dianping mini-program lets you view ratings, food photos, and menus with screen translation, but remote queue tickets and discount vouchers still demand +86."
+    },
+    "coreFrictionPoints": [
+      "Standalone Dianping strongly enforces +86 verification and blocks foreign numbers from joining online restaurant waitlists (its desktop site also frequently times out outside China).",
+      "Discounted group-buy set meals (Tuangou) and table reservations fail without a verified domestic mobile number."
+    ],
+    "stepByStepWorkaround": [
+      "Browse restaurants, ratings, and dish photos via the WeChat Dianping mini-program paired with WeChat's on-screen translate feature.",
+      "Walk into the restaurant 30-45 minutes before peak meal hours and ask the host stand to issue a paper queue number manually.",
+      "For high-demand dining spots requiring advance reservations, ask your hotel concierge to book under their local phone number."
+    ],
+    "recommendedAlternative": "Amap Global restaurant reviews or hotel concierge reservations",
+    "verifiedAt": "2026-11-24",
+    "sourceUrl": "https://apps.apple.com/us/app/dianping-discover-good-places/id351091731"
+  },
+  {
+    "id": "hellobike-meituan-bike",
+    "name": "Shared Bikes (HelloBike Blue vs. Meituan Yellow)",
+    "chineseName": "哈啰单车（蓝） / 美团单车（黄）",
+    "category": "maps-transit",
+    "plus86NeedLevel": "optional-workaround",
+    "standaloneAppForeignNumber": "unstable",
+    "miniProgramBypass": {
+      "available": true,
+      "hostApp": "Alipay",
+      "summary": "Blue HelloBikes (哈啰单车) scan and release directly inside a passport-verified Alipay account with zero extra +86 SMS, whereas yellow Meituan Bikes frequently stall on separate passport review or +86 prompts."
+    },
+    "coreFrictionPoints": [
+      "Yellow Meituan Bikes frequently require separate standalone passport verification or reject foreign SMS codes inside the Meituan Bike flow.",
+      "Foreign Alipay accounts lack domestic Sesame Credit scores, so HelloBike may place a small refundable deposit or per-ride pre-authorization."
+    ],
+    "stepByStepWorkaround": [
+      "Prioritize blue HelloBikes (哈啰单车) and scan the handlebar QR code directly inside your verified Alipay app—no separate bike app or +86 SIM needed.",
+      "Skip yellow Meituan Bikes unless you already hold a local +86 SIM and completed separate Meituan identity checks.",
+      "Always park inside painted white pavement bike rectangles before locking to avoid out-of-zone dispatch fees."
+    ],
+    "recommendedAlternative": "Alipay Metro/Bus Transit QR Code or DiDi Mini-Program",
+    "verifiedAt": "2026-11-24",
+    "sourceUrl": "https://www.hello-inc.com/"
+  },
+  {
+    "id": "shared-power-banks",
+    "name": "Shared Power Banks (Energy Monster / Meituan)",
+    "chineseName": "共享充电宝（怪兽/美团）",
+    "category": "utilities",
+    "plus86NeedLevel": "optional-workaround",
+    "standaloneAppForeignNumber": "unstable",
+    "miniProgramBypass": {
+      "available": true,
+      "hostApp": "Alipay",
+      "summary": "Scanning Energy Monster (怪兽充电) or Jiedian kiosks via Alipay works without +86 by pre-authorizing a refundable ¥99 RMB deposit."
+    },
+    "coreFrictionPoints": [
+      "Foreign Alipay accounts lack a domestic Sesame Credit score, so kiosks require a ¥99 RMB temporary deposit hold (refunded automatically upon return).",
+      "Yellow Meituan power bank kiosks often force a +86 SMS prompt or redirect to the Meituan app.",
+      "Chinese domestic civil aviation flights (CAAC rule effective June 28, 2025) strictly require personal power banks to display a legible China 3C (CCC) certification mark (unmarked overseas power banks are confiscated at domestic flight security). By contrast, 12306 high-speed rail security only checks capacity (<=100Wh) and does NOT inspect for 3C marks."
+    ],
+    "stepByStepWorkaround": [
+      "Look for Energy Monster (怪兽充电) or Jiedian kiosks rather than Meituan cabinets and scan the kiosk QR code inside Alipay.",
+      "Approve the ¥99 RMB temporary authorization hold and return the battery to any matching brand kiosk before leaving the city to release the deposit.",
+      "If you have Chinese domestic flights on your itinerary, buy a 3C-certified personal power bank locally (high-speed rail only requires <=100Wh and does not require a 3C mark)."
+    ],
+    "recommendedAlternative": "Bring a <=100Wh power bank for rail, or buy a China 3C-certified power bank for domestic flights",
+    "verifiedAt": "2026-12-25",
+    "sourceUrl": "https://www.alipay.com/"
+  },
+  {
+    "id": "museum-mini-programs",
+    "name": "Museum & Landmark Booking (Official English Portals & Mini-Programs)",
+    "chineseName": "故宫/国博/景区预约",
+    "category": "tickets-travel",
+    "plus86NeedLevel": "optional-workaround",
+    "standaloneAppForeignNumber": "unstable",
+    "miniProgramBypass": {
+      "available": true,
+      "hostApp": "Web",
+      "summary": "Official English web portals for the Palace Museum (bookingticket.dpm.org.cn) and National Museum of China (chnmuseum.cn) accept foreign passports and email registration 7 days ahead without a +86 number."
+    },
+    "coreFrictionPoints": [
+      "Flagship monuments release timed-entry tickets 7 days ahead at fixed Beijing times and sell out fast; walk-up ticket windows no longer exist at most Tier-1 monuments.",
+      "Smaller municipal museum WeChat mini-programs still occasionally time out on foreign SMS codes or reject international cards at checkout."
+    ],
+    "stepByStepWorkaround": [
+      "Book the Palace Museum (Forbidden City) directly at bookingticket.dpm.org.cn and the National Museum of China via chnmuseum.cn using your email and foreign passport 7 days ahead—no +86 SIM needed.",
+      "For smaller regional sites whose WeChat mini-programs still enforce +86 SMS, book through Trip.com or ask your hotel concierge to reserve using your passport details.",
+      "Always carry your original physical passport to the attraction entrance, as your passport chip or barcode serves as your entry ticket."
+    ],
+    "recommendedAlternative": "Official English portals (bookingticket.dpm.org.cn / chnmuseum.cn) or Trip.com Attraction Tickets",
+    "verifiedAt": "2026-11-24",
+    "sourceUrl": "https://bookingticket.dpm.org.cn/"
+  },
+  {
+    "id": "public-wifi",
+    "name": "Airport, Rail & Cafe Public Wi-Fi",
+    "chineseName": "机场高铁商场公共Wi-Fi",
+    "category": "utilities",
+    "plus86NeedLevel": "hard-required",
+    "standaloneAppForeignNumber": "blocked",
+    "miniProgramBypass": {
+      "available": false,
+      "hostApp": null,
+      "summary": "Captive portals across Chinese high-speed rail stations, malls, and chain cafes strictly require a +86 SMS OTP and run behind Mainland domestic network filtering."
+    },
+    "coreFrictionPoints": [
+      "Captive portals reject foreign mobile prefixes or silently drop international SMS login codes.",
+      "Even after connecting, public Wi-Fi uses Mainland domestic routing where Google, WhatsApp, and international eSIM download portals fail to load.",
+      "Travelers who wait until landing to install an eSIM via airport Wi-Fi frequently get stranded without data."
+    ],
+    "stepByStepWorkaround": [
+      "Purchase and install your travel eSIM on your home Wi-Fi before boarding so cellular data connects immediately when the aircraft lands.",
+      "If you must use airport Wi-Fi in an emergency (PEK, PVG, CAN), locate the self-service Wi-Fi kiosk in the arrival hall and scan your passport to print a one-time login voucher.",
+      "Avoid relying on cafe or train-station public Wi-Fi; tether your laptop to your overseas-routed travel eSIM hotspot instead."
+    ],
+    "recommendedAlternative": "Pre-installed Overseas-Routed Travel eSIM",
+    "verifiedAt": "2026-11-24",
+    "sourceUrl": "https://english.shanghai.gov.cn/"
+  },
+  {
+    "id": "taobao",
+    "name": "Taobao Online Shopping",
+    "chineseName": "淘宝",
+    "category": "social-shopping",
+    "plus86NeedLevel": "optional-workaround",
+    "standaloneAppForeignNumber": "works",
+    "miniProgramBypass": {
+      "available": true,
+      "hostApp": "Alipay",
+      "summary": "The standalone Taobao app officially supports foreign phone registration, an English interface mode in supported regions, and foreign-card payment via Alipay."
+    },
+    "coreFrictionPoints": [
+      "Domestic couriers and Cainiao/Hive Box smart parcel lockers send pickup codes via SMS to +86 numbers.",
+      "Occasional account security checks may request domestic ID verification if shipping addresses change abruptly."
+    ],
+    "stepByStepWorkaround": [
+      "Register Taobao with your home mobile number before arrival and link it to your passport-verified Alipay account.",
+      "When shipping items to a Chinese hotel, ask reception first, enter the hotel front desk phone number as the recipient contact, and put your English booking name and check-in dates in the address note.",
+      "Allow 2-4 days domestic shipping buffer before checking out of your hotel."
+    ],
+    "recommendedAlternative": "In-store retail shopping or hotel staff-assisted parcel receipt",
+    "verifiedAt": "2026-11-24",
+    "sourceUrl": "https://world.taobao.com/"
+  },
+  {
+    "id": "xiaohongshu",
+    "name": "Xiaohongshu (RedNote)",
+    "chineseName": "小红书",
+    "category": "social-shopping",
+    "plus86NeedLevel": "optional-workaround",
+    "standaloneAppForeignNumber": "works",
+    "miniProgramBypass": {
+      "available": false,
+      "hostApp": null,
+      "summary": "The standalone RedNote (Xiaohongshu) app natively supports foreign phone registration and built-in translation for travel guides, though posting or commenting from brand-new accounts may occasionally prompt extra checks."
+    },
+    "coreFrictionPoints": [
+      "Brand-new foreign accounts may encounter occasional commenting limits or secondary SMS verification if switching rapidly across IPs.",
+      "Switching back and forth between overseas eSIM exit IPs and Mainland hotel Wi-Fi can trigger temporary security prompts."
+    ],
+    "stepByStepWorkaround": [
+      "Register Xiaohongshu (RedNote) using your home mobile number before leaving home and turn on built-in comment and post translation.",
+      "Use it primarily for researching coffee shops, photo spots, and transit hacks while bookmarking Chinese place names into your notes app."
+    ],
+    "recommendedAlternative": "Dianping WeChat Mini-Program or Reddit r/travelchina",
+    "verifiedAt": "2026-11-24",
+    "sourceUrl": "https://apps.apple.com/us/app/rednote/id741292507"
+  },
+  {
+    "id": "douyin-mainland",
+    "name": "Douyin (Mainland China Version)",
+    "chineseName": "抖音",
+    "category": "social-shopping",
+    "plus86NeedLevel": "hard-required",
+    "standaloneAppForeignNumber": "blocked",
+    "miniProgramBypass": {
+      "available": false,
+      "hostApp": null,
+      "summary": "Separate ecosystem from international TikTok; account creation, commenting, live shopping, and coupon redemption require a real-name +86 mobile number."
+    },
+    "coreFrictionPoints": [
+      "International TikTok accounts cannot log into Douyin, and foreign phone numbers are blocked from full registration.",
+      "Note also that international TikTok itself gets blocked on Mainland SIMs and Hong Kong exit-IP eSIMs (MCC 454); you need a Singapore/home-routed exit for TikTok."
+    ],
+    "stepByStepWorkaround": [
+      "If you want international TikTok while in China, buy a Singapore-routed or smart-routed eSIM (such as Trip.com SG Smart or Jetpac) rather than installing Douyin.",
+      "If you only want to watch Douyin clips locally, browse in guest mode without attempting foreign-number login."
+    ],
+    "recommendedAlternative": "International TikTok via Singapore-routed travel eSIM",
+    "verifiedAt": "2026-11-24",
+    "sourceUrl": "https://www.douyin.com/"
+  },
+  {
+    "id": "xianyu-hospital",
+    "name": "Public Hospital Registration & Xianyu",
+    "chineseName": "公立医院挂号 / 闲鱼",
+    "category": "utilities",
+    "plus86NeedLevel": "hard-required",
+    "standaloneAppForeignNumber": "blocked",
+    "miniProgramBypass": {
+      "available": false,
+      "hostApp": null,
+      "summary": "Standard public hospital WeChat appointment queues and Xianyu secondhand trading require verified +86 numbers and often Mainland Resident ID validation."
+    },
+    "coreFrictionPoints": [
+      "Public hospital WeChat appointment mini-programs require a +86 number for registration alerts and frequently reject foreign passport formats online.",
+      "Xianyu secondhand marketplace enforces real-name Alipay Mainland verification and +86 logistics coordination."
+    ],
+    "stepByStepWorkaround": [
+      "For non-emergency medical care in Tier-1/Tier-2 cities, walk directly into the hospital's International Clinic / VIP Department (国际部) with your original passport to register in person.",
+      "Call your travel insurance assistance line to coordinate English-speaking international clinics in Beijing, Shanghai, Guangzhou, or Shenzhen.",
+      "Skip Xianyu on short visits; use Taobao or physical retail stores instead."
+    ],
+    "recommendedAlternative": "Hospital International/VIP Clinic walk-in registration with passport",
+    "verifiedAt": "2026-11-24",
+    "sourceUrl": "https://english.beijing.gov.cn/"
+  },
+  {
+    "id": "qr-food-order-lockers",
+    "name": "Restaurant QR Ordering & Delivery Lockers",
+    "chineseName": "餐厅扫码点餐与外卖柜",
+    "category": "food-local",
+    "plus86NeedLevel": "optional-workaround",
+    "standaloneAppForeignNumber": "unstable",
+    "miniProgramBypass": {
+      "available": true,
+      "hostApp": "Both",
+      "summary": "Most chain coffee/tea shops (Luckin, Heytea) and casual restaurants work via WeChat or Alipay table QR codes with built-in screen translation, though some checkout screens pop up a +86 loyalty gate."
+    },
+    "coreFrictionPoints": [
+      "Certain fast-food chains (e.g., KFC kiosks), milk-tea apps, and self-service lockers trigger a sudden +86 SMS prompt right before payment.",
+      "Smart meal lockers and parcel cabinets send 6-digit pickup PINs to +86 numbers."
+    ],
+    "stepByStepWorkaround": [
+      "Scan the table QR code in WeChat or Alipay and activate the built-in Translate Mini-Program button.",
+      "If a loyalty signup modal asks for a +86 SMS code, tap Back or look for 'Guest Checkout / Skip'; if blocked, wave over a server to place the order at the counter register.",
+      "Avoid smart food lockers without a +86 number by having hotel deliveries dropped directly with the front desk."
+    ],
+    "recommendedAlternative": "Counter staff ordering with Alipay/WeChat merchant QR payment",
+    "verifiedAt": "2026-11-24",
+    "sourceUrl": "https://www.wechat.com/en/"
+  }
+]

@@ -1,0 +1,16 @@
+# Dependencies & build caches
+node_modules/
+npm-debug.log*
+*.tgz
+*.log
+
+# Local environment & secrets
+.env
+.env.*
+
+# Local submission & gate reports (internal operations only)
+docs/seo/
+
+# OS artifacts
+.DS_Store
+Thumbs.db

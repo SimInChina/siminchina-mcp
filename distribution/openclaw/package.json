@@ -1,0 +1,11 @@
+{
+  "name": "@siminchina/openclaw-mcp",
+  "version": "1.0.0",
+  "description": "SimInChina remote MCP integration for OpenClaw",
+  "homepage": "https://siminchina.com",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/SimInChina/siminchina-mcp",
+    "directory": "distribution/openclaw"
+  }
+}

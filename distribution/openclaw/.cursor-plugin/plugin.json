@@ -1,0 +1,18 @@
+{
+  "name": "siminchina",
+  "displayName": "SimInChina MCP",
+  "version": "1.0.0",
+  "description": "Deterministic China eSIM comparison, 15-carrier roaming math, 20-app +86 matrix & 35-phone check.",
+  "author": {
+    "name": "SimInChina",
+    "email": "admin@siminchina.com"
+  },
+  "keywords": [
+    "mcp",
+    "siminchina",
+    "calculator",
+    "advisor",
+    "tools"
+  ],
+  "logo": "assets/icon.png"
+}

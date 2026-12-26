@@ -1,0 +1,543 @@
+[
+  {
+    "id": "us-t-mobile",
+    "country": "US",
+    "carrierName": "T-Mobile",
+    "planTiers": [
+      {
+        "tierName": "Experience More / Go5G Plus / Magenta MAX",
+        "supportedInChina": true,
+        "includedHighSpeedGb": 5,
+        "dailyRateLocal": "$0 (5GB included)",
+        "dailyRateUsd": 0,
+        "passOptions": "5GB high-speed included in China, then unlimited at 256kbps; optional International Pass: $5/1d (512MB) or $10/1d (2GB), $50/10d (15GB), $75/30d (30GB)",
+        "cycleCapUsd": null,
+        "throttleSpeedKbps": 256,
+        "breakEvenDaysVsEsim": "free-within-cap"
+      },
+      {
+        "tierName": "Experience Beyond / Go5G Next",
+        "supportedInChina": true,
+        "includedHighSpeedGb": 15,
+        "dailyRateLocal": "$0 (15GB included)",
+        "dailyRateUsd": 0,
+        "passOptions": "15GB high-speed included in China, then unlimited at 256kbps; optional International Pass $5/1d (512MB), $50/10d (15GB), or $75/30d (30GB)",
+        "cycleCapUsd": null,
+        "throttleSpeedKbps": 256,
+        "breakEvenDaysVsEsim": "free-within-cap"
+      },
+      {
+        "tierName": "Essentials / Base Postpaid (No High-Speed Included)",
+        "supportedInChina": true,
+        "includedHighSpeedGb": 0,
+        "dailyRateLocal": "$5-$10 USD (1-day pass)",
+        "dailyRateUsd": 5,
+        "passOptions": "International Pass: $5/1d (512MB), $10/1d (2GB), $50/10d (15GB), $75/30d (30GB)",
+        "cycleCapUsd": null,
+        "throttleSpeedKbps": 256,
+        "breakEvenDaysVsEsim": 2
+      }
+    ],
+    "exitIpCountry": "US",
+    "tiktokChatgptWork": true,
+    "roamingSuspensionWarningDays": null,
+    "antiBillShockSettings": [
+      "Enable Data Roaming only if you are on a plan with included 5GB/15GB China high-speed data; otherwise turn Data Roaming OFF and switch to a travel eSIM after Day 1-2.",
+      "Standard voice calls while roaming in China cost $0.25/min unless routed over Wi-Fi Calling to US numbers.",
+      "Disable Allow Cellular Data Switching if pairing T-Mobile with a separate travel eSIM."
+    ],
+    "verifiedAt": "2026-11-24",
+    "sourceUrl": "https://www.t-mobile.com/cell-phone-plans/international-roaming-plans"
+  },
+  {
+    "id": "us-google-fi",
+    "country": "US",
+    "carrierName": "Google Fi",
+    "planTiers": [
+      {
+        "tierName": "Unlimited Premium (formerly Unlimited Plus)",
+        "supportedInChina": true,
+        "includedHighSpeedGb": 50,
+        "dailyRateLocal": "$0 (up to 50GB/mo)",
+        "dailyRateUsd": 0,
+        "passOptions": "50GB high-speed data included in China with native US exit IP; primary US usage required (travelers report warnings around ~50 days abroad and data suspension 30 days later)",
+        "cycleCapUsd": null,
+        "throttleSpeedKbps": 256,
+        "breakEvenDaysVsEsim": "free-within-cap"
+      },
+      {
+        "tierName": "Flexible Plan",
+        "supportedInChina": true,
+        "includedHighSpeedGb": 0,
+        "dailyRateLocal": "$10 USD / GB (est. at 1GB/day)",
+        "dailyRateUsd": 10,
+        "passOptions": "Pay-as-you-go $10/GB high-speed data in China (estimated at 1GB/day; Bill Protection caps single-line data charges at $60/mo per Fi policy)",
+        "cycleCapUsd": 60,
+        "throttleSpeedKbps": 256,
+        "breakEvenDaysVsEsim": 1
+      },
+      {
+        "tierName": "Simply Unlimited",
+        "supportedInChina": false,
+        "includedHighSpeedGb": 0,
+        "dailyRateLocal": null,
+        "dailyRateUsd": null,
+        "passOptions": "Does not support international roaming in China (US, Canada, and Mexico only); upgrade plan before leaving US or buy a travel eSIM",
+        "cycleCapUsd": null,
+        "throttleSpeedKbps": null,
+        "breakEvenDaysVsEsim": "never-use-roaming"
+      }
+    ],
+    "exitIpCountry": "US",
+    "tiktokChatgptWork": true,
+    "roamingSuspensionWarningDays": 50,
+    "antiBillShockSettings": [
+      "Activate and use Google Fi inside the United States before departing; newly activated accounts flown immediately to China risk rapid international data suspension.",
+      "Primary US usage is required: travelers commonly report suspension warning emails around ~50 consecutive days abroad, followed by international data cutoff 30 days later.",
+      "Voice calls over cellular roaming cost $0.20/min; use Wi-Fi Calling or WhatsApp/FaceTime Audio instead."
+    ],
+    "verifiedAt": "2026-11-24",
+    "sourceUrl": "https://fi.google.com/about/international-rates"
+  },
+  {
+    "id": "us-verizon",
+    "country": "US",
+    "carrierName": "Verizon",
+    "planTiers": [
+      {
+        "tierName": "Unlimited Ultimate",
+        "supportedInChina": true,
+        "includedHighSpeedGb": 15,
+        "dailyRateLocal": "$0 (15GB/mo included)",
+        "dailyRateUsd": 0,
+        "passOptions": "15GB/month high-speed data included in China, then unlimited at 1.5Mbps (1500kbps); optional $10 for an extra 2GB of high-speed data",
+        "cycleCapUsd": null,
+        "throttleSpeedKbps": 1500,
+        "breakEvenDaysVsEsim": "free-within-cap"
+      },
+      {
+        "tierName": "Unlimited Plus / Welcome / Legacy (TravelPass)",
+        "supportedInChina": true,
+        "includedHighSpeedGb": 2,
+        "dailyRateLocal": "$12 USD / day",
+        "dailyRateUsd": 12,
+        "passOptions": "TravelPass $12/24-hour session (2GB high-speed/day, then reduced speeds); $100/month International Monthly Plan option",
+        "cycleCapUsd": null,
+        "throttleSpeedKbps": 1000,
+        "breakEvenDaysVsEsim": 1
+      }
+    ],
+    "exitIpCountry": "US",
+    "tiktokChatgptWork": true,
+    "roamingSuspensionWarningDays": null,
+    "antiBillShockSettings": [
+      "Keep your primary Verizon line switched OFF by default in China to prevent spam calls routing to voicemail or weak-signal iMessage fallback to standard SMS from triggering a $12/day TravelPass session.",
+      "Prefer bank app push/biometric 3DS over travel eSIM data; if you briefly re-enable your Verizon line solely to receive an incoming bank SMS, keep Data Roaming OFF, decline all incoming calls, send zero outgoing texts, and verify current TravelPass billing-trigger terms before travelling.",
+      "If you keep the line on, turning OFF Data Roaming alone is NOT enough: also disable Allow Cellular Data Switching and enable Wi-Fi Calling before leaving the US."
+    ],
+    "verifiedAt": "2026-12-25",
+    "sourceUrl": "https://www.verizon.com/plans/international/international-travel/"
+  },
+  {
+    "id": "us-att",
+    "country": "US",
+    "carrierName": "AT&T",
+    "planTiers": [
+      {
+        "tierName": "International Day Pass (Primary Line)",
+        "supportedInChina": true,
+        "includedHighSpeedGb": 0,
+        "dailyRateLocal": "$12 USD / day",
+        "dailyRateUsd": 12,
+        "passOptions": "$12/day per 24h session ($6/day additional lines on same account); billed for maximum 10 days ($120 cap) per billing cycle using domestic plan data pool",
+        "cycleCapUsd": 120,
+        "throttleSpeedKbps": null,
+        "breakEvenDaysVsEsim": 1
+      }
+    ],
+    "exitIpCountry": "US",
+    "tiktokChatgptWork": true,
+    "roamingSuspensionWarningDays": null,
+    "antiBillShockSettings": [
+      "Keep your primary AT&T line switched OFF by default in China to prevent spam calls forwarding to voicemail or weak-signal iMessage fallback to standard SMS from triggering a $12/day International Day Pass charge.",
+      "Prefer bank app push/biometric 3DS over travel eSIM data; if you briefly re-enable your AT&T line solely to receive an incoming bank SMS, keep Data Roaming OFF, decline all incoming calls, send zero outgoing texts, and verify current International Day Pass billing-trigger terms before travelling.",
+      "If you must keep AT&T active, turn OFF Data Roaming AND Allow Cellular Data Switching; Wi-Fi Calling may work over travel eSIM data where supported, subject to device compatibility, destination call rates, and current AT&T terms."
+    ],
+    "verifiedAt": "2026-12-25",
+    "sourceUrl": "https://www.att.com/international/day-pass/"
+  },
+  {
+    "id": "uk-three",
+    "country": "UK",
+    "carrierName": "Three UK",
+    "planTiers": [
+      {
+        "tierName": "Go Roam Around the World Extra (New/Upgraded Contracts from Dec 18, 2025)",
+        "supportedInChina": true,
+        "includedHighSpeedGb": 12,
+        "dailyRateLocal": "£8 GBP / day",
+        "dailyRateUsd": 10.48,
+        "passOptions": "£8/day daily roaming pass (legacy contracts started Oct 1, 2021 to Dec 17, 2025 pay £7/day), subject to 12GB monthly fair usage cap",
+        "cycleCapUsd": null,
+        "throttleSpeedKbps": null,
+        "breakEvenDaysVsEsim": 1
+      }
+    ],
+    "exitIpCountry": "UK",
+    "tiktokChatgptWork": true,
+    "roamingSuspensionWarningDays": null,
+    "antiBillShockSettings": [
+      "Switch Data Roaming OFF on your Three UK SIM before boarding and disable Automatic Mobile Data Switching.",
+      "Keep the Three UK SIM active only for free incoming UK bank 2FA SMS if needed; never initiate outgoing calls or SMS over cellular roaming.",
+      "Use a travel eSIM for trips exceeding 1 day—10 days on Three UK costs £80 (~$105) vs ~$17-$20 for a China eSIM."
+    ],
+    "verifiedAt": "2026-12-25",
+    "sourceUrl": "https://www.three.co.uk/support/roaming-and-calling-abroad/roaming-abroad"
+  },
+  {
+    "id": "uk-o2",
+    "country": "UK",
+    "carrierName": "O2 UK",
+    "planTiers": [
+      {
+        "tierName": "O2 Travel Bolt On (Standard Pay Monthly & Plus/Volt)",
+        "supportedInChina": true,
+        "includedHighSpeedGb": 0,
+        "dailyRateLocal": "£7 GBP / day",
+        "dailyRateUsd": 9.17,
+        "passOptions": "£7/day unlimited roaming data throttled to 2Mbps speed cap, plus unlimited standard minutes and texts (O2 Plus/Volt plans cover 27 destinations and do NOT include China free)",
+        "cycleCapUsd": null,
+        "throttleSpeedKbps": 2000,
+        "breakEvenDaysVsEsim": 1
+      },
+      {
+        "tierName": "Inclusive Zone Ultimate (Ultimate Plans Only)",
+        "supportedInChina": true,
+        "includedHighSpeedGb": 25,
+        "dailyRateLocal": "£0 (Ultimate plans only)",
+        "dailyRateUsd": 0,
+        "passOptions": "China is included at £0/day ONLY on O2 Ultimate plans (75 destinations, 2Mbps speed cap); standard Plus/Volt plans exclude China",
+        "cycleCapUsd": null,
+        "throttleSpeedKbps": 2000,
+        "breakEvenDaysVsEsim": "free-within-cap"
+      }
+    ],
+    "exitIpCountry": "UK",
+    "tiktokChatgptWork": true,
+    "roamingSuspensionWarningDays": null,
+    "antiBillShockSettings": [
+      "Note the 2Mbps speed cap on O2 Travel Bolt On—heavy map loading, video calls, and uploads feel sluggish even at £7/day.",
+      "Disable Data Roaming and Cellular Data Switching on your O2 SIM when using a travel eSIM so a stray packet does not trigger £7/day.",
+      "Check My O2 app before departure: only O2 Ultimate plans include China at £0/day; Plus and Volt plans exclude Mainland China."
+    ],
+    "verifiedAt": "2026-12-25",
+    "sourceUrl": "https://www.o2.co.uk/international/using-your-phone-abroad"
+  },
+  {
+    "id": "uk-ee",
+    "country": "UK",
+    "carrierName": "EE",
+    "planTiers": [
+      {
+        "tierName": "Rest of World Zone 1 Pass",
+        "supportedInChina": true,
+        "includedHighSpeedGb": 50,
+        "dailyRateLocal": "£5-£6 GBP / day",
+        "dailyRateUsd": 7.21,
+        "passOptions": "£5-£6/day (est. £5.50 midpoint ≈ $7.21/d) or £25-£30/7-day pass drawing from domestic allowance (up to 50GB monthly FUP)",
+        "cycleCapUsd": null,
+        "throttleSpeedKbps": null,
+        "breakEvenDaysVsEsim": 1
+      },
+      {
+        "tierName": "Full Works / Inclusive Extra Roam Abroad",
+        "supportedInChina": true,
+        "includedHighSpeedGb": 50,
+        "dailyRateLocal": "£0 (included Extra)",
+        "dailyRateUsd": 0,
+        "passOptions": "Included at no extra daily fee on qualifying Full Works tiers covering Rest of World Zone 1 (50GB monthly FUP)",
+        "cycleCapUsd": null,
+        "throttleSpeedKbps": null,
+        "breakEvenDaysVsEsim": "free-within-cap"
+      }
+    ],
+    "exitIpCountry": "UK",
+    "tiktokChatgptWork": true,
+    "roamingSuspensionWarningDays": null,
+    "antiBillShockSettings": [
+      "If you do not hold the Full Works inclusive roaming benefit, a travel eSIM beats EE's £5-£6/day (£25-£30/week) passes starting from Day 2.",
+      "Set a monthly spend cap in the EE app and turn OFF Data Roaming on your EE SIM when using a separate China eSIM.",
+      "Keep incoming SMS active for UK bank 3DS verification while routing all data through your travel eSIM."
+    ],
+    "verifiedAt": "2026-12-25",
+    "sourceUrl": "https://ee.co.uk/help/mobile/roaming"
+  },
+  {
+    "id": "uk-vodafone",
+    "country": "UK",
+    "carrierName": "Vodafone UK",
+    "planTiers": [
+      {
+        "tierName": "Around the World Zone D",
+        "supportedInChina": true,
+        "includedHighSpeedGb": 25,
+        "dailyRateLocal": "£8.00 GBP / day",
+        "dailyRateUsd": 10.48,
+        "passOptions": "Zone D daily roaming fee (£8.00/day on current Pay Monthly plans; £7.85 or £6/day on older legacy contracts) using UK plan data up to 25GB FUP",
+        "cycleCapUsd": null,
+        "throttleSpeedKbps": null,
+        "breakEvenDaysVsEsim": 1
+      }
+    ],
+    "exitIpCountry": "UK",
+    "tiktokChatgptWork": true,
+    "roamingSuspensionWarningDays": null,
+    "antiBillShockSettings": [
+      "At £8/day (~$10.48/day), Vodafone Zone D costs £80 (~$105) over 10 days; buy a travel eSIM for any trip longer than 1 day.",
+      "Turn OFF Data Roaming, Cellular Data Switching, and avoid answering cellular calls on the Vodafone line inside China.",
+      "Set a £0 roaming spend cap inside My Vodafone before departure if relying purely on a travel eSIM."
+    ],
+    "verifiedAt": "2026-12-25",
+    "sourceUrl": "https://www.vodafone.co.uk/mobile/global-roaming"
+  },
+  {
+    "id": "au-optus",
+    "country": "AU",
+    "carrierName": "Optus",
+    "planTiers": [
+      {
+        "tierName": "Optus Choice Plus Postpaid (Zone 1 Daily Roaming)",
+        "supportedInChina": true,
+        "includedHighSpeedGb": 5,
+        "dailyRateLocal": "AUD $5 / day",
+        "dailyRateUsd": 3.25,
+        "passOptions": "China is in Zone 1: AUD $5/24h (~$3.25 USD) for 5GB/day high-speed data + unlimited standard calls & SMS (stacks if 5GB exceeded in 24h)",
+        "cycleCapUsd": null,
+        "throttleSpeedKbps": null,
+        "breakEvenDaysVsEsim": 3
+      },
+      {
+        "tierName": "Legacy Optus Postpaid Plans",
+        "supportedInChina": true,
+        "includedHighSpeedGb": 1,
+        "dailyRateLocal": "AUD $10 / day",
+        "dailyRateUsd": 6.5,
+        "passOptions": "Older tariffs charge AUD $10/day (~$6.50 USD) for 1GB/day in Zone 1",
+        "cycleCapUsd": null,
+        "throttleSpeedKbps": null,
+        "breakEvenDaysVsEsim": 1
+      }
+    ],
+    "exitIpCountry": "AU",
+    "tiktokChatgptWork": true,
+    "roamingSuspensionWarningDays": null,
+    "antiBillShockSettings": [
+      "Optus Choice Plus AUD $5/day (~$3.25 USD for 5GB/day + Australian exit IP) beats an extra travel eSIM on 1-3 day trips; for 4+ days, switch to a travel eSIM.",
+      "Verify in My Optus app that you are on Choice Plus ($5/5GB) rather than a legacy $10/1GB tariff before landing.",
+      "If switching to a travel eSIM on 4+ day trips, turn OFF Data Roaming and Cellular Data Switching on your Optus line so you do not keep triggering $5/day."
+    ],
+    "verifiedAt": "2026-11-24",
+    "sourceUrl": "https://www.optus.com.au/mobile/plans/international-roaming"
+  },
+  {
+    "id": "au-telstra",
+    "country": "AU",
+    "carrierName": "Telstra",
+    "planTiers": [
+      {
+        "tierName": "International Roaming Day Pass (Zone 2)",
+        "supportedInChina": true,
+        "includedHighSpeedGb": 2,
+        "dailyRateLocal": "AUD $10 / day",
+        "dailyRateUsd": 6.5,
+        "passOptions": "China is in Zone 2: AUD $10/day (~$6.50 USD) for 2GB/day high-speed data + unlimited calls & SMS; extra 2GB auto-top-up costs another AUD $10",
+        "cycleCapUsd": null,
+        "throttleSpeedKbps": null,
+        "breakEvenDaysVsEsim": 1
+      }
+    ],
+    "exitIpCountry": "AU",
+    "tiktokChatgptWork": true,
+    "roamingSuspensionWarningDays": null,
+    "antiBillShockSettings": [
+      "Switch to a travel eSIM for any trip longer than 1 day—14 days on Telstra Zone 2 costs AUD $140 (~$91 USD) vs ~$19.50 for a 15-day China eSIM.",
+      "Disable Data Roaming and Allow Cellular Data Switching on the Telstra SIM before takeoff; leave incoming SMS active for Australian bank OTPs only.",
+      "Watch out for the automatic AUD $10 extra 2GB charge if you use Telstra Day Pass on heavy photo-backup days (disable iCloud/Google Photos cellular backup)."
+    ],
+    "verifiedAt": "2026-11-24",
+    "sourceUrl": "https://www.telstra.com.au/international-roaming"
+  },
+  {
+    "id": "sg-singtel",
+    "country": "SG",
+    "carrierName": "Singtel",
+    "planTiers": [
+      {
+        "tierName": "ReadyRoam Asia (19 Destinations incl. China)",
+        "supportedInChina": true,
+        "includedHighSpeedGb": 6,
+        "dailyRateLocal": "SGD $18 / 30d",
+        "dailyRateUsd": 13.95,
+        "passOptions": "ReadyRoam Asia SGD $18 (~$13.95 USD) for 6GB / 30 days across 19 destinations (larger 12GB-18GB Asia packs also available in My Singtel app)",
+        "cycleCapUsd": null,
+        "throttleSpeedKbps": null,
+        "breakEvenDaysVsEsim": 30
+      },
+      {
+        "tierName": "Pay-Per-Use Roaming (No Active ReadyRoam Pack)",
+        "supportedInChina": true,
+        "includedHighSpeedGb": 0,
+        "dailyRateLocal": "SGD $25 / MB",
+        "dailyRateUsd": 19.38,
+        "passOptions": "Extreme bill-shock rate of SGD $25 per MB (~$19.38 USD/MB) if Data Roaming is enabled without an active ReadyRoam pack",
+        "cycleCapUsd": null,
+        "throttleSpeedKbps": null,
+        "breakEvenDaysVsEsim": "never-use-roaming"
+      }
+    ],
+    "exitIpCountry": "SG",
+    "tiktokChatgptWork": true,
+    "roamingSuspensionWarningDays": null,
+    "antiBillShockSettings": [
+      "NEVER turn on Data Roaming on Singtel in China without first purchasing and confirming an active ReadyRoam Asia pack—unbundled pay-per-use costs SGD $25/MB.",
+      "Singtel ReadyRoam Asia (SGD $18 / ~$13.95 USD for 6GB / 30d) beats a 15-30 day travel eSIM for light data users with Singapore exit IP; heavy 15-50GB travelers get more data per dollar on Jetpac or Trip.com eSIM.",
+      "Disable Data Roaming before ReadyRoam reaches 100% exhaustion or enable DataRoam Saver in My Singtel app."
+    ],
+    "verifiedAt": "2026-12-25",
+    "sourceUrl": "https://www.singtel.com/personal/products-services/mobile/roaming/all-plans"
+  },
+  {
+    "id": "sg-simba",
+    "country": "SG",
+    "carrierName": "SIMBA Telecom",
+    "planTiers": [
+      {
+        "tierName": "SuperRoam APAC Plans (Included China Roaming)",
+        "supportedInChina": true,
+        "includedHighSpeedGb": 18,
+        "dailyRateLocal": "SGD $0 (18-50GB+ included)",
+        "dailyRateUsd": 0,
+        "passOptions": "SuperRoam tiers include 18GB to 50GB+ APAC roaming covering China (roaming on China Telecom 5G); pay-per-use excess SGD $4/GB billed in 10MB blocks from SIMBA Wallet",
+        "cycleCapUsd": null,
+        "throttleSpeedKbps": null,
+        "breakEvenDaysVsEsim": "free-within-cap"
+      }
+    ],
+    "exitIpCountry": "SG",
+    "tiktokChatgptWork": true,
+    "roamingSuspensionWarningDays": null,
+    "antiBillShockSettings": [
+      "SIMBA SuperRoam users generally do NOT need to buy a travel eSIM for China—your included APAC pool exits in Singapore with full TikTok, ChatGPT, Google, and WhatsApp access.",
+      "Check your remaining APAC roaming bucket inside the My SIMBA app before flying; excess usage bills at SGD $4/GB from your SIMBA Wallet.",
+      "Keep your SIMBA SIM active for Singapore bank/Singpass OTPs and pair with YouTrip or Wise linked to Alipay."
+    ],
+    "verifiedAt": "2026-11-24",
+    "sourceUrl": "https://www.simba.sg/roaming"
+  },
+  {
+    "id": "sg-eight",
+    "country": "SG",
+    "carrierName": "Eight Telecom",
+    "planTiers": [
+      {
+        "tierName": "5G+ Ultra / Supreme APAC Shared Pool",
+        "supportedInChina": true,
+        "includedHighSpeedGb": 38,
+        "dailyRateLocal": "SGD $0 (38-48GB APAC + shared pool)",
+        "dailyRateUsd": 0,
+        "passOptions": "5G+ Ultra ($14.80) and 5G+ Supreme ($18.80) include 38GB-48GB APAC roaming plus large shared regional data pools covering China via China Mobile (Fortune Eight $11.80 includes 28GB APAC); extra APAC add-ons cost SGD $3.88/GB",
+        "cycleCapUsd": null,
+        "throttleSpeedKbps": null,
+        "breakEvenDaysVsEsim": "free-within-cap"
+      }
+    ],
+    "exitIpCountry": "SG",
+    "tiktokChatgptWork": true,
+    "roamingSuspensionWarningDays": null,
+    "antiBillShockSettings": [
+      "Eight Telecom 5G+ Ultra/Supreme and Fortune Eight subscribers can skip buying a separate China eSIM for standard trips, keeping a Singapore exit IP.",
+      "Monitor your APAC allowance in the Eight app so you can purchase SGD $3.88/GB top-ups intentionally if streaming heavily.",
+      "Verify Data Roaming is enabled on your Eight line after landing and manually select China Mobile if initial registration stalls."
+    ],
+    "verifiedAt": "2026-11-24",
+    "sourceUrl": "https://www.eight.com.sg/"
+  },
+  {
+    "id": "my-maxis",
+    "country": "MY",
+    "carrierName": "Maxis",
+    "planTiers": [
+      {
+        "tierName": "Maxis 1-Day Unlimited Data Pass (China)",
+        "supportedInChina": true,
+        "includedHighSpeedGb": 2,
+        "dailyRateLocal": "RM29 / day",
+        "dailyRateUsd": 7.02,
+        "passOptions": "1-Day Unlimited Data Pass RM29/day (~$7.02 USD) in China (FUP applies); 7-Day APAC Pass RM69 (~$16.70) or 30-Day Multi-Country Pass RM149 (~$36.06) with native Malaysian exit IP",
+        "cycleCapUsd": null,
+        "throttleSpeedKbps": 1000,
+        "breakEvenDaysVsEsim": 1
+      },
+      {
+        "tierName": "Maxis 7-Day APAC (RM69) / 30-Day Multi-Country (RM149)",
+        "supportedInChina": true,
+        "includedHighSpeedGb": 30,
+        "dailyRateLocal": "RM69 / 7d (cap RM149 / 30d)",
+        "dailyRateUsd": 2.385,
+        "passOptions": "7-Day APAC Pass RM69 (~$16.70 USD) or 30-Day Multi-Country Pass capped at RM149 (~$36.06 USD) covering China with native Malaysian IP",
+        "cycleCapUsd": 36.06,
+        "throttleSpeedKbps": 1000,
+        "breakEvenDaysVsEsim": 30
+      }
+    ],
+    "exitIpCountry": "MY",
+    "tiktokChatgptWork": true,
+    "roamingSuspensionWarningDays": null,
+    "antiBillShockSettings": [
+      "ALWAYS keep your Malaysian physical SIM active in your phone (with Data Roaming OFF if using a travel eSIM) so Maybank/CIMB/Public Bank TAC and 3DS OTP SMS arrive reliably.",
+      "Do not change your Alipay or WeChat phone number while in China to avoid account risk locks; link Wise, BigPay, or a Malaysian card before leaving.",
+      "On 2-15 day trips, a travel eSIM costs less than RM29/day or RM69/7d passes—turn OFF Data Roaming and Cellular Data Switching on Maxis; for a full 30-day stay, Maxis's RM149 (~$36) Multi-Country Pass is close to a 30-day SG eSIM."
+    ],
+    "verifiedAt": "2026-12-25",
+    "sourceUrl": "https://www.maxis.com.my/en/mobile-plans/maxis-roaming/"
+  },
+  {
+    "id": "my-celcomdigi",
+    "country": "MY",
+    "carrierName": "CelcomDigi",
+    "planTiers": [
+      {
+        "tierName": "Postpaid 7-Day Unlimited Asia Roaming Pass",
+        "supportedInChina": true,
+        "includedHighSpeedGb": 14,
+        "dailyRateLocal": "RM58-RM60 / 7d (30d ~RM70)",
+        "dailyRateUsd": 2.04,
+        "passOptions": "Postpaid 7-day Unlimited Asia Roaming RM58-RM60 (~$14.28 midpoint; RM29 with Postpaid 5G 120+ 50% rebate), 14-day RM98 (RM49 rebate), or monthly 80GB pass capped at ~RM70 (~$16.94)",
+        "cycleCapUsd": 16.94,
+        "throttleSpeedKbps": 1000,
+        "breakEvenDaysVsEsim": 30
+      },
+      {
+        "tierName": "Prepaid 3-7 Day Asia Roaming Pass",
+        "supportedInChina": true,
+        "includedHighSpeedGb": 5,
+        "dailyRateLocal": "RM30-RM35 / 3-7d",
+        "dailyRateUsd": 1.21,
+        "passOptions": "Prepaid Asia passes: 3-day RM30 (~$7.26, 5GB), 7-day RM35 (~$8.47, 5GB), or 7-day RM50 (8GB) with native Malaysian IP",
+        "cycleCapUsd": null,
+        "throttleSpeedKbps": 1000,
+        "breakEvenDaysVsEsim": 14
+      }
+    ],
+    "exitIpCountry": "MY",
+    "tiktokChatgptWork": true,
+    "roamingSuspensionWarningDays": null,
+    "antiBillShockSettings": [
+      "CelcomDigi's RM30-RM35 prepaid packs and ~RM70 (~$17) 30-day 80GB postpaid pass beat travel eSIMs on matching trip lengths while keeping your Malaysian SIM active for banking TAC SMS.",
+      "Subscribe to the pass inside the CelcomDigi app BEFORE turning on Data Roaming in China so you are not charged default daily rates.",
+      "Keep your CelcomDigi SIM inserted (never swap it out) so bank 3DS SMS and Touch 'n Go / Alipay security checks complete reliably."
+    ],
+    "verifiedAt": "2026-12-25",
+    "sourceUrl": "https://www.celcomdigi.com/roaming/postpaid"
+  }
+]

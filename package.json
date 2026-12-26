@@ -1,0 +1,46 @@
+{
+  "name": "siminchina-mcp",
+  "version": "1.0.0",
+  "description": "Standalone read-only MCP server for SimInChina: 12 China eSIM/SIM/Wi-Fi plans, 15 home carrier roaming calculators, 20 China app +86 rules, 35 phone compatibility profiles, airport desks, and WhatsApp fixes.",
+  "type": "module",
+  "license": "MIT",
+  "bin": {
+    "siminchina-mcp": "./src/index.mjs"
+  },
+  "main": "./src/index.mjs",
+  "scripts": {
+    "start": "node ./src/index.mjs",
+    "test": "node ./test/smoke.mjs",
+    "gate": "node ./test/fullscore-local-gate.mjs"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "china-esim",
+    "china-sim-card",
+    "international-roaming",
+    "travel-connectivity",
+    "siminchina"
+  ],
+  "homepage": "https://siminchina.com",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/SimInChina/siminchina-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/SimInChina/siminchina-mcp/issues"
+  },
+  "author": "SimInChina Editorial Desk",
+  "files": [
+    "src/",
+    "data/",
+    "assets/",
+    "skills/",
+    "server.json",
+    "README.md",
+    "LICENSE"
+  ]
+}

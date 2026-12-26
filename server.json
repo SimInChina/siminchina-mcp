@@ -1,0 +1,32 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.SimInChina/siminchina-mcp",
+  "title": "SimInChina — China Travel eSIM, Roaming & +86 Compatibility MCP",
+  "description": "Deterministic China eSIM comparison, 15-carrier roaming math, 20-app +86 matrix & 35-phone check.",
+  "version": "1.0.0",
+  "websiteUrl": "https://siminchina.com",
+  "icons": [
+    {
+      "src": "https://siminchina.com/logo.svg",
+      "mimeType": "image/svg+xml"
+    },
+    {
+      "src": "https://siminchina.com/logo.png",
+      "mimeType": "image/png"
+    }
+  ],
+  "repository": {
+    "url": "https://github.com/SimInChina/siminchina-mcp",
+    "source": "github"
+  },
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "siminchina-mcp",
+      "version": "1.0.0",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ]
+}

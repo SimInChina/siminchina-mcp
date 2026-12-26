@@ -1,0 +1,11 @@
+{
+  "name": "siminchina",
+  "version": "1.0.0",
+  "description": "Deterministic China eSIM comparison, 15-carrier roaming math, 20-app +86 matrix & 35-phone check.",
+  "mcpServers": {
+    "siminchina": {
+      "command": "npx",
+      "args": ["-y", "siminchina-mcp@1.0.0"]
+    }
+  }
+}
