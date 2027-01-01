@@ -75,6 +75,9 @@ All 9 tools declare `readOnlyHint: true`, `destructiveHint: false`, `idempotentH
 - WhatsApp in China Troubleshooting Guide: [https://siminchina.com/guides/whatsapp-in-china](https://siminchina.com/guides/whatsapp-in-china)
 - Interactive Roaming Calculator & 35-Phone Checker: [https://siminchina.com/tools/esim-vs-roaming](https://siminchina.com/tools/esim-vs-roaming)
 - Editorial Policy & Evidence Standards: [https://siminchina.com/editorial-policy](https://siminchina.com/editorial-policy)
+- Field Notes on 20 China Apps & +86 Rules (Substack): [https://siminchina.substack.com/p/siminchina-field-notes-navigating](https://siminchina.substack.com/p/siminchina-field-notes-navigating)
+- China eSIM Routing & Roaming Dataset Technical Overview (GitHub Pages): [https://siminchina.github.io/china-esim-routing-dataset-2026.html](https://siminchina.github.io/china-esim-routing-dataset-2026.html)
+- Kaggle Open Dataset & Breakeven Notebook: [https://www.kaggle.com/code/sotomicheal/china-travel-esim-vs-roaming-breakeven-2026](https://www.kaggle.com/code/sotomicheal/china-travel-esim-vs-roaming-breakeven-2026)
 
 ## License & Scope Disclaimer
 
